@@ -1,0 +1,84 @@
+experiment:
+  name: crafter_cognitive_slot_v3_full_eval
+  protocol: within_seed_continual
+  seeds: [100, 101, 102, 103, 104]
+  episodes_per_seed: 100
+  max_steps_per_episode: 200
+  seed_workers: 4
+  continual_within_seed: true
+full_eval:
+  seeds: [100, 101, 102, 103, 104]
+  arms: [none, incontext_rag, mem0, memorybank, hipporag, reflexion, slot_memory]
+  pretrain_episodes: 100
+  eval_episodes: 5
+  max_steps_per_episode: 200
+  update_memory_during_eval: false
+observation:
+  domain: crafter
+  goal: Survive and unlock achievements.
+  summary_recent_action_window: 8
+  summary_known_entities_cap: 40
+  visual_anchor_mode: none
+vlm:
+  backend: vllm
+  model: "${VLM_MODEL}"
+  base_url: "${VLM_BASE_URL}"
+  tokenizer: "${VLM_TOKENIZER}"
+  invocation_mode: auto_inject
+  enable_thinking: false
+  temperature: 0.2
+  thinking_budget: 1024
+  perception_tokens: 256
+  auto_inject_decision_tokens: 256
+  actor_image_frames: 1
+  react_turn_tokens: 320
+  thinking_answer_reserve: 256
+  max_react_turns: 3
+  max_retries_per_turn: 1
+summary:
+  enable_thinking: false
+  tokens: 384
+  max_retries: 1
+memory:
+  backend: slot_memory
+  enable_recall: true
+  total_memory_budget_tokens: 600
+  embedder: all-MiniLM-L6-v2
+  exact_cos_threshold: 0.94
+  exact_jaccard_threshold: 0.85
+slot_memory:
+  geometry: spherical_product
+  encoder_type: linear
+  dynamics_type: rotation
+  slots: 16
+  slot_dim: 4
+  hidden_dim: 256
+  soft_temperature: 0.08
+  lambda_sparse: 0.05
+  lambda_util: 0.15
+  lambda_decorr: 0.05
+  lambda_residual: 0.05
+  lambda_uniform: 0.15
+  lambda_balance: 0.05
+  memory_batch: 8
+  online_replay_steps: 8
+  episode_replay_steps: 128
+  replay_batch_size: 64
+  changed_sample_ratio: 0.70
+  active_slot_threshold: 0.08
+  per_alpha: 0.6
+  per_beta_start: 0.4
+  per_beta_end: 1.0
+  replay_capacity: 4096
+  learning_rate: 0.005
+  early_stop: true
+readout:
+  rollout_depth: 2
+  beam_width: 4
+  slot_sim_threshold: 0.80
+  min_neighbor_count: 2
+  min_support: 0.60
+  min_lift: 1.5
+  min_delta_excess: 0.20
+  min_slot_displacement: 0.08
+  top_k_neighbors: 24

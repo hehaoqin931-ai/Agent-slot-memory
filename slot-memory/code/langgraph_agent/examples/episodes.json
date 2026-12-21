@@ -1,0 +1,4 @@
+[
+  {"episode_id": "mw-000", "environment": "miniworld", "task": "Find and reach the red cube.", "max_steps": 384, "options": {"start": [4, 2], "goal": [0, 6], "heading": 0}},
+  {"episode_id": "sw-000", "environment": "scienceworld", "task": "find-animal", "variation": 150, "max_steps": 100, "options": {"asset_dir": "/path/to/scienceworld_t5_assets"}}
+]

@@ -1,0 +1,2850 @@
+{
+  "schema_version": 1,
+  "layout_seed": 20261119,
+  "order_seed": 20261209,
+  "episodes_per_domain": 100,
+  "minimum_distance_exclusive": 8,
+  "domains": {
+    "minigrid": {
+      "layout_sha256": "3765fbdebc68a0f8783e9a698194e88cced7f56f02ed6cc5c53a493b1c54273d",
+      "env_config": {
+        "layout_seed": 20261119
+      },
+      "max_steps": 384,
+      "episodes": [
+        {
+          "episode_id": "minigrid-001",
+          "start": [
+            1,
+            3
+          ],
+          "goal": [
+            11,
+            1
+          ],
+          "distance": 12,
+          "seed": 20261209,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-002",
+          "start": [
+            17,
+            16
+          ],
+          "goal": [
+            8,
+            5
+          ],
+          "distance": 26,
+          "seed": 20261210,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-003",
+          "start": [
+            3,
+            3
+          ],
+          "goal": [
+            8,
+            13
+          ],
+          "distance": 19,
+          "seed": 20261211,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-004",
+          "start": [
+            5,
+            14
+          ],
+          "goal": [
+            11,
+            3
+          ],
+          "distance": 21,
+          "seed": 20261212,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-005",
+          "start": [
+            13,
+            9
+          ],
+          "goal": [
+            5,
+            2
+          ],
+          "distance": 15,
+          "seed": 20261213,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-006",
+          "start": [
+            6,
+            13
+          ],
+          "goal": [
+            17,
+            8
+          ],
+          "distance": 16,
+          "seed": 20261214,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-007",
+          "start": [
+            4,
+            14
+          ],
+          "goal": [
+            1,
+            6
+          ],
+          "distance": 11,
+          "seed": 20261215,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-008",
+          "start": [
+            8,
+            17
+          ],
+          "goal": [
+            1,
+            14
+          ],
+          "distance": 10,
+          "seed": 20261216,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-009",
+          "start": [
+            11,
+            15
+          ],
+          "goal": [
+            6,
+            16
+          ],
+          "distance": 12,
+          "seed": 20261217,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-010",
+          "start": [
+            8,
+            16
+          ],
+          "goal": [
+            2,
+            13
+          ],
+          "distance": 9,
+          "seed": 20261218,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-011",
+          "start": [
+            1,
+            14
+          ],
+          "goal": [
+            7,
+            2
+          ],
+          "distance": 18,
+          "seed": 20261219,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-012",
+          "start": [
+            10,
+            13
+          ],
+          "goal": [
+            12,
+            4
+          ],
+          "distance": 13,
+          "seed": 20261220,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-013",
+          "start": [
+            7,
+            7
+          ],
+          "goal": [
+            17,
+            11
+          ],
+          "distance": 24,
+          "seed": 20261221,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-014",
+          "start": [
+            8,
+            14
+          ],
+          "goal": [
+            10,
+            5
+          ],
+          "distance": 17,
+          "seed": 20261222,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-015",
+          "start": [
+            8,
+            10
+          ],
+          "goal": [
+            3,
+            1
+          ],
+          "distance": 18,
+          "seed": 20261223,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-016",
+          "start": [
+            4,
+            17
+          ],
+          "goal": [
+            7,
+            6
+          ],
+          "distance": 20,
+          "seed": 20261224,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-017",
+          "start": [
+            6,
+            13
+          ],
+          "goal": [
+            17,
+            2
+          ],
+          "distance": 22,
+          "seed": 20261225,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-018",
+          "start": [
+            17,
+            10
+          ],
+          "goal": [
+            8,
+            16
+          ],
+          "distance": 15,
+          "seed": 20261226,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-019",
+          "start": [
+            13,
+            15
+          ],
+          "goal": [
+            3,
+            11
+          ],
+          "distance": 14,
+          "seed": 20261227,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-020",
+          "start": [
+            6,
+            15
+          ],
+          "goal": [
+            7,
+            1
+          ],
+          "distance": 25,
+          "seed": 20261228,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-021",
+          "start": [
+            10,
+            15
+          ],
+          "goal": [
+            1,
+            16
+          ],
+          "distance": 16,
+          "seed": 20261229,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-022",
+          "start": [
+            10,
+            4
+          ],
+          "goal": [
+            7,
+            13
+          ],
+          "distance": 18,
+          "seed": 20261230,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-023",
+          "start": [
+            10,
+            17
+          ],
+          "goal": [
+            7,
+            5
+          ],
+          "distance": 27,
+          "seed": 20261231,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-024",
+          "start": [
+            11,
+            3
+          ],
+          "goal": [
+            1,
+            12
+          ],
+          "distance": 21,
+          "seed": 20261232,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-025",
+          "start": [
+            14,
+            10
+          ],
+          "goal": [
+            7,
+            12
+          ],
+          "distance": 9,
+          "seed": 20261233,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-026",
+          "start": [
+            1,
+            15
+          ],
+          "goal": [
+            14,
+            12
+          ],
+          "distance": 16,
+          "seed": 20261234,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-027",
+          "start": [
+            13,
+            17
+          ],
+          "goal": [
+            13,
+            2
+          ],
+          "distance": 15,
+          "seed": 20261235,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-028",
+          "start": [
+            13,
+            17
+          ],
+          "goal": [
+            14,
+            5
+          ],
+          "distance": 13,
+          "seed": 20261236,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-029",
+          "start": [
+            3,
+            4
+          ],
+          "goal": [
+            5,
+            16
+          ],
+          "distance": 18,
+          "seed": 20261237,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-030",
+          "start": [
+            12,
+            11
+          ],
+          "goal": [
+            10,
+            3
+          ],
+          "distance": 12,
+          "seed": 20261238,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-031",
+          "start": [
+            9,
+            12
+          ],
+          "goal": [
+            14,
+            7
+          ],
+          "distance": 10,
+          "seed": 20261239,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-032",
+          "start": [
+            17,
+            11
+          ],
+          "goal": [
+            2,
+            1
+          ],
+          "distance": 25,
+          "seed": 20261240,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-033",
+          "start": [
+            6,
+            17
+          ],
+          "goal": [
+            15,
+            4
+          ],
+          "distance": 22,
+          "seed": 20261241,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-034",
+          "start": [
+            10,
+            3
+          ],
+          "goal": [
+            5,
+            16
+          ],
+          "distance": 24,
+          "seed": 20261242,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-035",
+          "start": [
+            12,
+            8
+          ],
+          "goal": [
+            4,
+            15
+          ],
+          "distance": 17,
+          "seed": 20261243,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-036",
+          "start": [
+            6,
+            4
+          ],
+          "goal": [
+            12,
+            5
+          ],
+          "distance": 11,
+          "seed": 20261244,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-037",
+          "start": [
+            14,
+            5
+          ],
+          "goal": [
+            1,
+            5
+          ],
+          "distance": 19,
+          "seed": 20261245,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-038",
+          "start": [
+            14,
+            1
+          ],
+          "goal": [
+            1,
+            2
+          ],
+          "distance": 14,
+          "seed": 20261246,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-039",
+          "start": [
+            3,
+            5
+          ],
+          "goal": [
+            4,
+            12
+          ],
+          "distance": 12,
+          "seed": 20261247,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-040",
+          "start": [
+            6,
+            3
+          ],
+          "goal": [
+            8,
+            11
+          ],
+          "distance": 20,
+          "seed": 20261248,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-041",
+          "start": [
+            15,
+            2
+          ],
+          "goal": [
+            12,
+            8
+          ],
+          "distance": 9,
+          "seed": 20261249,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-042",
+          "start": [
+            15,
+            11
+          ],
+          "goal": [
+            6,
+            8
+          ],
+          "distance": 24,
+          "seed": 20261250,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-043",
+          "start": [
+            12,
+            13
+          ],
+          "goal": [
+            14,
+            4
+          ],
+          "distance": 11,
+          "seed": 20261251,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-044",
+          "start": [
+            14,
+            6
+          ],
+          "goal": [
+            10,
+            14
+          ],
+          "distance": 12,
+          "seed": 20261252,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-045",
+          "start": [
+            3,
+            11
+          ],
+          "goal": [
+            12,
+            14
+          ],
+          "distance": 12,
+          "seed": 20261253,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-046",
+          "start": [
+            7,
+            1
+          ],
+          "goal": [
+            1,
+            13
+          ],
+          "distance": 18,
+          "seed": 20261254,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-047",
+          "start": [
+            4,
+            17
+          ],
+          "goal": [
+            12,
+            15
+          ],
+          "distance": 16,
+          "seed": 20261255,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-048",
+          "start": [
+            15,
+            1
+          ],
+          "goal": [
+            14,
+            17
+          ],
+          "distance": 19,
+          "seed": 20261256,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-049",
+          "start": [
+            15,
+            5
+          ],
+          "goal": [
+            13,
+            16
+          ],
+          "distance": 13,
+          "seed": 20261257,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-050",
+          "start": [
+            8,
+            5
+          ],
+          "goal": [
+            17,
+            16
+          ],
+          "distance": 26,
+          "seed": 20261258,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-051",
+          "start": [
+            16,
+            1
+          ],
+          "goal": [
+            15,
+            10
+          ],
+          "distance": 14,
+          "seed": 20261259,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-052",
+          "start": [
+            15,
+            8
+          ],
+          "goal": [
+            2,
+            12
+          ],
+          "distance": 17,
+          "seed": 20261260,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-053",
+          "start": [
+            16,
+            15
+          ],
+          "goal": [
+            2,
+            3
+          ],
+          "distance": 28,
+          "seed": 20261261,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-054",
+          "start": [
+            11,
+            6
+          ],
+          "goal": [
+            2,
+            7
+          ],
+          "distance": 18,
+          "seed": 20261262,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-055",
+          "start": [
+            17,
+            2
+          ],
+          "goal": [
+            6,
+            7
+          ],
+          "distance": 16,
+          "seed": 20261263,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-056",
+          "start": [
+            15,
+            8
+          ],
+          "goal": [
+            12,
+            15
+          ],
+          "distance": 10,
+          "seed": 20261264,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-057",
+          "start": [
+            14,
+            4
+          ],
+          "goal": [
+            8,
+            11
+          ],
+          "distance": 15,
+          "seed": 20261265,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-058",
+          "start": [
+            10,
+            11
+          ],
+          "goal": [
+            4,
+            3
+          ],
+          "distance": 22,
+          "seed": 20261266,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-059",
+          "start": [
+            14,
+            12
+          ],
+          "goal": [
+            2,
+            5
+          ],
+          "distance": 21,
+          "seed": 20261267,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-060",
+          "start": [
+            8,
+            3
+          ],
+          "goal": [
+            7,
+            10
+          ],
+          "distance": 20,
+          "seed": 20261268,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-061",
+          "start": [
+            17,
+            2
+          ],
+          "goal": [
+            8,
+            16
+          ],
+          "distance": 23,
+          "seed": 20261269,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-062",
+          "start": [
+            1,
+            9
+          ],
+          "goal": [
+            6,
+            4
+          ],
+          "distance": 10,
+          "seed": 20261270,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-063",
+          "start": [
+            7,
+            4
+          ],
+          "goal": [
+            12,
+            11
+          ],
+          "distance": 18,
+          "seed": 20261271,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-064",
+          "start": [
+            4,
+            16
+          ],
+          "goal": [
+            12,
+            15
+          ],
+          "distance": 15,
+          "seed": 20261272,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-065",
+          "start": [
+            3,
+            16
+          ],
+          "goal": [
+            8,
+            8
+          ],
+          "distance": 17,
+          "seed": 20261273,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-066",
+          "start": [
+            15,
+            11
+          ],
+          "goal": [
+            7,
+            6
+          ],
+          "distance": 21,
+          "seed": 20261274,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-067",
+          "start": [
+            3,
+            12
+          ],
+          "goal": [
+            11,
+            4
+          ],
+          "distance": 20,
+          "seed": 20261275,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-068",
+          "start": [
+            4,
+            10
+          ],
+          "goal": [
+            16,
+            12
+          ],
+          "distance": 14,
+          "seed": 20261276,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-069",
+          "start": [
+            1,
+            13
+          ],
+          "goal": [
+            7,
+            6
+          ],
+          "distance": 13,
+          "seed": 20261277,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-070",
+          "start": [
+            16,
+            17
+          ],
+          "goal": [
+            17,
+            7
+          ],
+          "distance": 17,
+          "seed": 20261278,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-071",
+          "start": [
+            16,
+            17
+          ],
+          "goal": [
+            4,
+            3
+          ],
+          "distance": 28,
+          "seed": 20261279,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-072",
+          "start": [
+            17,
+            13
+          ],
+          "goal": [
+            15,
+            1
+          ],
+          "distance": 18,
+          "seed": 20261280,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-073",
+          "start": [
+            15,
+            6
+          ],
+          "goal": [
+            13,
+            15
+          ],
+          "distance": 11,
+          "seed": 20261281,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-074",
+          "start": [
+            13,
+            9
+          ],
+          "goal": [
+            1,
+            17
+          ],
+          "distance": 20,
+          "seed": 20261282,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-075",
+          "start": [
+            17,
+            13
+          ],
+          "goal": [
+            3,
+            1
+          ],
+          "distance": 26,
+          "seed": 20261283,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-076",
+          "start": [
+            14,
+            8
+          ],
+          "goal": [
+            8,
+            5
+          ],
+          "distance": 15,
+          "seed": 20261284,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-077",
+          "start": [
+            5,
+            1
+          ],
+          "goal": [
+            1,
+            9
+          ],
+          "distance": 12,
+          "seed": 20261285,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-078",
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            10,
+            15
+          ],
+          "distance": 25,
+          "seed": 20261286,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-079",
+          "start": [
+            16,
+            15
+          ],
+          "goal": [
+            9,
+            12
+          ],
+          "distance": 10,
+          "seed": 20261287,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-080",
+          "start": [
+            5,
+            6
+          ],
+          "goal": [
+            16,
+            1
+          ],
+          "distance": 16,
+          "seed": 20261288,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-081",
+          "start": [
+            17,
+            17
+          ],
+          "goal": [
+            4,
+            8
+          ],
+          "distance": 28,
+          "seed": 20261289,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-082",
+          "start": [
+            6,
+            8
+          ],
+          "goal": [
+            13,
+            6
+          ],
+          "distance": 17,
+          "seed": 20261290,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-083",
+          "start": [
+            17,
+            16
+          ],
+          "goal": [
+            5,
+            11
+          ],
+          "distance": 17,
+          "seed": 20261291,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-084",
+          "start": [
+            12,
+            13
+          ],
+          "goal": [
+            3,
+            16
+          ],
+          "distance": 14,
+          "seed": 20261292,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-085",
+          "start": [
+            2,
+            12
+          ],
+          "goal": [
+            8,
+            7
+          ],
+          "distance": 13,
+          "seed": 20261293,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-086",
+          "start": [
+            13,
+            9
+          ],
+          "goal": [
+            1,
+            12
+          ],
+          "distance": 15,
+          "seed": 20261294,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-087",
+          "start": [
+            16,
+            10
+          ],
+          "goal": [
+            10,
+            5
+          ],
+          "distance": 11,
+          "seed": 20261295,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-088",
+          "start": [
+            5,
+            17
+          ],
+          "goal": [
+            15,
+            3
+          ],
+          "distance": 24,
+          "seed": 20261296,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-089",
+          "start": [
+            17,
+            7
+          ],
+          "goal": [
+            7,
+            2
+          ],
+          "distance": 15,
+          "seed": 20261297,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-090",
+          "start": [
+            4,
+            6
+          ],
+          "goal": [
+            11,
+            2
+          ],
+          "distance": 11,
+          "seed": 20261298,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-091",
+          "start": [
+            7,
+            17
+          ],
+          "goal": [
+            2,
+            6
+          ],
+          "distance": 18,
+          "seed": 20261299,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-092",
+          "start": [
+            5,
+            17
+          ],
+          "goal": [
+            6,
+            4
+          ],
+          "distance": 22,
+          "seed": 20261300,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-093",
+          "start": [
+            2,
+            3
+          ],
+          "goal": [
+            6,
+            16
+          ],
+          "distance": 19,
+          "seed": 20261301,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-094",
+          "start": [
+            6,
+            11
+          ],
+          "goal": [
+            17,
+            8
+          ],
+          "distance": 16,
+          "seed": 20261302,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-095",
+          "start": [
+            17,
+            14
+          ],
+          "goal": [
+            5,
+            4
+          ],
+          "distance": 26,
+          "seed": 20261303,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-096",
+          "start": [
+            4,
+            8
+          ],
+          "goal": [
+            3,
+            13
+          ],
+          "distance": 10,
+          "seed": 20261304,
+          "heading": 3
+        },
+        {
+          "episode_id": "minigrid-097",
+          "start": [
+            4,
+            2
+          ],
+          "goal": [
+            8,
+            13
+          ],
+          "distance": 21,
+          "seed": 20261305,
+          "heading": 0
+        },
+        {
+          "episode_id": "minigrid-098",
+          "start": [
+            6,
+            10
+          ],
+          "goal": [
+            4,
+            6
+          ],
+          "distance": 12,
+          "seed": 20261306,
+          "heading": 1
+        },
+        {
+          "episode_id": "minigrid-099",
+          "start": [
+            4,
+            16
+          ],
+          "goal": [
+            6,
+            4
+          ],
+          "distance": 20,
+          "seed": 20261307,
+          "heading": 2
+        },
+        {
+          "episode_id": "minigrid-100",
+          "start": [
+            4,
+            4
+          ],
+          "goal": [
+            15,
+            14
+          ],
+          "distance": 25,
+          "seed": 20261308,
+          "heading": 3
+        }
+      ]
+    },
+    "miniworld": {
+      "layout_sha256": "48ee2244be0f96862df2a6f8380c83b99d1e9b7a41854c4786ece10b1aeaabf3",
+      "env_config": {
+        "rows": 8,
+        "cols": 8,
+        "room_size": 3.0,
+        "gap": 0.25,
+        "layout_seed": 20261119,
+        "forward_step": 3.25,
+        "forward_drift": 0.0,
+        "turn_step_deg": 90.0,
+        "action_mode": "junction",
+        "room_step": true,
+        "obs_size": 224,
+        "episode_cap": 8192,
+        "area_grid": 0.5,
+        "beta": 0.25,
+        "goal_reward": 1.0,
+        "fov_deg": 60.0,
+        "min_visible_fraction": 0.6,
+        "navigation_align_deg": 7.5,
+        "waypoint_tolerance": 0.22,
+        "route_tolerance": 0.35,
+        "scan_turns": 4,
+        "stuck_limit": 6,
+        "step_penalty": 0.2
+      },
+      "max_steps": 384,
+      "episodes": [
+        {
+          "episode_id": "miniworld-001",
+          "start": [
+            3,
+            4
+          ],
+          "goal": [
+            7,
+            4
+          ],
+          "distance": 14,
+          "seed": 20261209,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-002",
+          "start": [
+            2,
+            2
+          ],
+          "goal": [
+            5,
+            4
+          ],
+          "distance": 17,
+          "seed": 20261210,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-003",
+          "start": [
+            1,
+            7
+          ],
+          "goal": [
+            5,
+            2
+          ],
+          "distance": 25,
+          "seed": 20261211,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-004",
+          "start": [
+            4,
+            3
+          ],
+          "goal": [
+            6,
+            0
+          ],
+          "distance": 9,
+          "seed": 20261212,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-005",
+          "start": [
+            5,
+            4
+          ],
+          "goal": [
+            1,
+            5
+          ],
+          "distance": 21,
+          "seed": 20261213,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-006",
+          "start": [
+            5,
+            6
+          ],
+          "goal": [
+            0,
+            0
+          ],
+          "distance": 15,
+          "seed": 20261214,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-007",
+          "start": [
+            7,
+            0
+          ],
+          "goal": [
+            1,
+            5
+          ],
+          "distance": 31,
+          "seed": 20261215,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-008",
+          "start": [
+            3,
+            4
+          ],
+          "goal": [
+            1,
+            0
+          ],
+          "distance": 40,
+          "seed": 20261216,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-009",
+          "start": [
+            0,
+            2
+          ],
+          "goal": [
+            7,
+            7
+          ],
+          "distance": 18,
+          "seed": 20261217,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-010",
+          "start": [
+            1,
+            0
+          ],
+          "goal": [
+            6,
+            6
+          ],
+          "distance": 29,
+          "seed": 20261218,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-011",
+          "start": [
+            4,
+            4
+          ],
+          "goal": [
+            2,
+            3
+          ],
+          "distance": 23,
+          "seed": 20261219,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-012",
+          "start": [
+            1,
+            4
+          ],
+          "goal": [
+            6,
+            1
+          ],
+          "distance": 30,
+          "seed": 20261220,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-013",
+          "start": [
+            2,
+            7
+          ],
+          "goal": [
+            2,
+            2
+          ],
+          "distance": 33,
+          "seed": 20261221,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-014",
+          "start": [
+            5,
+            3
+          ],
+          "goal": [
+            2,
+            6
+          ],
+          "distance": 26,
+          "seed": 20261222,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-015",
+          "start": [
+            7,
+            0
+          ],
+          "goal": [
+            5,
+            6
+          ],
+          "distance": 22,
+          "seed": 20261223,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-016",
+          "start": [
+            5,
+            7
+          ],
+          "goal": [
+            4,
+            3
+          ],
+          "distance": 13,
+          "seed": 20261224,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-017",
+          "start": [
+            1,
+            3
+          ],
+          "goal": [
+            4,
+            0
+          ],
+          "distance": 36,
+          "seed": 20261225,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-018",
+          "start": [
+            2,
+            6
+          ],
+          "goal": [
+            7,
+            3
+          ],
+          "distance": 12,
+          "seed": 20261226,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-019",
+          "start": [
+            5,
+            0
+          ],
+          "goal": [
+            7,
+            5
+          ],
+          "distance": 19,
+          "seed": 20261227,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-020",
+          "start": [
+            1,
+            7
+          ],
+          "goal": [
+            6,
+            7
+          ],
+          "distance": 11,
+          "seed": 20261228,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-021",
+          "start": [
+            7,
+            0
+          ],
+          "goal": [
+            0,
+            4
+          ],
+          "distance": 33,
+          "seed": 20261229,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-022",
+          "start": [
+            2,
+            3
+          ],
+          "goal": [
+            4,
+            2
+          ],
+          "distance": 27,
+          "seed": 20261230,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-023",
+          "start": [
+            4,
+            5
+          ],
+          "goal": [
+            2,
+            4
+          ],
+          "distance": 23,
+          "seed": 20261231,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-024",
+          "start": [
+            2,
+            4
+          ],
+          "goal": [
+            1,
+            6
+          ],
+          "distance": 11,
+          "seed": 20261232,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-025",
+          "start": [
+            7,
+            0
+          ],
+          "goal": [
+            5,
+            7
+          ],
+          "distance": 21,
+          "seed": 20261233,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-026",
+          "start": [
+            6,
+            1
+          ],
+          "goal": [
+            7,
+            3
+          ],
+          "distance": 13,
+          "seed": 20261234,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-027",
+          "start": [
+            1,
+            7
+          ],
+          "goal": [
+            4,
+            0
+          ],
+          "distance": 30,
+          "seed": 20261235,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-028",
+          "start": [
+            1,
+            0
+          ],
+          "goal": [
+            1,
+            5
+          ],
+          "distance": 41,
+          "seed": 20261236,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-029",
+          "start": [
+            6,
+            2
+          ],
+          "goal": [
+            6,
+            0
+          ],
+          "distance": 14,
+          "seed": 20261237,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-030",
+          "start": [
+            2,
+            3
+          ],
+          "goal": [
+            5,
+            1
+          ],
+          "distance": 29,
+          "seed": 20261238,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-031",
+          "start": [
+            3,
+            0
+          ],
+          "goal": [
+            0,
+            7
+          ],
+          "distance": 32,
+          "seed": 20261239,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-032",
+          "start": [
+            7,
+            2
+          ],
+          "goal": [
+            4,
+            2
+          ],
+          "distance": 9,
+          "seed": 20261240,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-033",
+          "start": [
+            3,
+            0
+          ],
+          "goal": [
+            0,
+            4
+          ],
+          "distance": 37,
+          "seed": 20261241,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-034",
+          "start": [
+            7,
+            7
+          ],
+          "goal": [
+            4,
+            0
+          ],
+          "distance": 22,
+          "seed": 20261242,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-035",
+          "start": [
+            6,
+            4
+          ],
+          "goal": [
+            2,
+            7
+          ],
+          "distance": 15,
+          "seed": 20261243,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-036",
+          "start": [
+            5,
+            7
+          ],
+          "goal": [
+            5,
+            1
+          ],
+          "distance": 18,
+          "seed": 20261244,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-037",
+          "start": [
+            6,
+            3
+          ],
+          "goal": [
+            2,
+            4
+          ],
+          "distance": 19,
+          "seed": 20261245,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-038",
+          "start": [
+            4,
+            4
+          ],
+          "goal": [
+            5,
+            5
+          ],
+          "distance": 12,
+          "seed": 20261246,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-039",
+          "start": [
+            5,
+            3
+          ],
+          "goal": [
+            7,
+            6
+          ],
+          "distance": 17,
+          "seed": 20261247,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-040",
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            6,
+            7
+          ],
+          "distance": 25,
+          "seed": 20261248,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-041",
+          "start": [
+            6,
+            7
+          ],
+          "goal": [
+            4,
+            5
+          ],
+          "distance": 12,
+          "seed": 20261249,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-042",
+          "start": [
+            0,
+            0
+          ],
+          "goal": [
+            5,
+            1
+          ],
+          "distance": 34,
+          "seed": 20261250,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-043",
+          "start": [
+            7,
+            3
+          ],
+          "goal": [
+            2,
+            1
+          ],
+          "distance": 21,
+          "seed": 20261251,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-044",
+          "start": [
+            2,
+            0
+          ],
+          "goal": [
+            2,
+            6
+          ],
+          "distance": 38,
+          "seed": 20261252,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-045",
+          "start": [
+            3,
+            2
+          ],
+          "goal": [
+            5,
+            6
+          ],
+          "distance": 16,
+          "seed": 20261253,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-046",
+          "start": [
+            3,
+            5
+          ],
+          "goal": [
+            6,
+            0
+          ],
+          "distance": 30,
+          "seed": 20261254,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-047",
+          "start": [
+            6,
+            1
+          ],
+          "goal": [
+            6,
+            7
+          ],
+          "distance": 18,
+          "seed": 20261255,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-048",
+          "start": [
+            2,
+            6
+          ],
+          "goal": [
+            7,
+            4
+          ],
+          "distance": 11,
+          "seed": 20261256,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-049",
+          "start": [
+            0,
+            3
+          ],
+          "goal": [
+            3,
+            6
+          ],
+          "distance": 10,
+          "seed": 20261257,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-050",
+          "start": [
+            6,
+            6
+          ],
+          "goal": [
+            4,
+            2
+          ],
+          "distance": 14,
+          "seed": 20261258,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-051",
+          "start": [
+            6,
+            1
+          ],
+          "goal": [
+            6,
+            6
+          ],
+          "distance": 17,
+          "seed": 20261259,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-052",
+          "start": [
+            4,
+            7
+          ],
+          "goal": [
+            0,
+            0
+          ],
+          "distance": 23,
+          "seed": 20261260,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-053",
+          "start": [
+            1,
+            7
+          ],
+          "goal": [
+            6,
+            0
+          ],
+          "distance": 28,
+          "seed": 20261261,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-054",
+          "start": [
+            4,
+            2
+          ],
+          "goal": [
+            0,
+            0
+          ],
+          "distance": 32,
+          "seed": 20261262,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-055",
+          "start": [
+            0,
+            1
+          ],
+          "goal": [
+            6,
+            7
+          ],
+          "distance": 20,
+          "seed": 20261263,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-056",
+          "start": [
+            4,
+            0
+          ],
+          "goal": [
+            4,
+            7
+          ],
+          "distance": 25,
+          "seed": 20261264,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-057",
+          "start": [
+            2,
+            5
+          ],
+          "goal": [
+            6,
+            0
+          ],
+          "distance": 29,
+          "seed": 20261265,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-058",
+          "start": [
+            1,
+            5
+          ],
+          "goal": [
+            1,
+            0
+          ],
+          "distance": 41,
+          "seed": 20261266,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-059",
+          "start": [
+            0,
+            2
+          ],
+          "goal": [
+            6,
+            3
+          ],
+          "distance": 23,
+          "seed": 20261267,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-060",
+          "start": [
+            6,
+            6
+          ],
+          "goal": [
+            2,
+            3
+          ],
+          "distance": 13,
+          "seed": 20261268,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-061",
+          "start": [
+            7,
+            6
+          ],
+          "goal": [
+            1,
+            6
+          ],
+          "distance": 14,
+          "seed": 20261269,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-062",
+          "start": [
+            7,
+            7
+          ],
+          "goal": [
+            3,
+            3
+          ],
+          "distance": 12,
+          "seed": 20261270,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-063",
+          "start": [
+            6,
+            7
+          ],
+          "goal": [
+            3,
+            0
+          ],
+          "distance": 24,
+          "seed": 20261271,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-064",
+          "start": [
+            7,
+            6
+          ],
+          "goal": [
+            2,
+            4
+          ],
+          "distance": 13,
+          "seed": 20261272,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-065",
+          "start": [
+            2,
+            5
+          ],
+          "goal": [
+            7,
+            0
+          ],
+          "distance": 28,
+          "seed": 20261273,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-066",
+          "start": [
+            1,
+            2
+          ],
+          "goal": [
+            2,
+            3
+          ],
+          "distance": 40,
+          "seed": 20261274,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-067",
+          "start": [
+            3,
+            1
+          ],
+          "goal": [
+            0,
+            0
+          ],
+          "distance": 42,
+          "seed": 20261275,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-068",
+          "start": [
+            6,
+            3
+          ],
+          "goal": [
+            0,
+            0
+          ],
+          "distance": 25,
+          "seed": 20261276,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-069",
+          "start": [
+            4,
+            0
+          ],
+          "goal": [
+            2,
+            7
+          ],
+          "distance": 29,
+          "seed": 20261277,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-070",
+          "start": [
+            1,
+            7
+          ],
+          "goal": [
+            3,
+            0
+          ],
+          "distance": 31,
+          "seed": 20261278,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-071",
+          "start": [
+            6,
+            3
+          ],
+          "goal": [
+            0,
+            5
+          ],
+          "distance": 18,
+          "seed": 20261279,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-072",
+          "start": [
+            3,
+            7
+          ],
+          "goal": [
+            7,
+            2
+          ],
+          "distance": 11,
+          "seed": 20261280,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-073",
+          "start": [
+            3,
+            6
+          ],
+          "goal": [
+            5,
+            2
+          ],
+          "distance": 22,
+          "seed": 20261281,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-074",
+          "start": [
+            2,
+            1
+          ],
+          "goal": [
+            0,
+            6
+          ],
+          "distance": 35,
+          "seed": 20261282,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-075",
+          "start": [
+            2,
+            7
+          ],
+          "goal": [
+            3,
+            2
+          ],
+          "distance": 20,
+          "seed": 20261283,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-076",
+          "start": [
+            4,
+            6
+          ],
+          "goal": [
+            0,
+            4
+          ],
+          "distance": 10,
+          "seed": 20261284,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-077",
+          "start": [
+            6,
+            4
+          ],
+          "goal": [
+            0,
+            7
+          ],
+          "distance": 17,
+          "seed": 20261285,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-078",
+          "start": [
+            7,
+            0
+          ],
+          "goal": [
+            2,
+            3
+          ],
+          "distance": 32,
+          "seed": 20261286,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-079",
+          "start": [
+            1,
+            5
+          ],
+          "goal": [
+            4,
+            7
+          ],
+          "distance": 17,
+          "seed": 20261287,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-080",
+          "start": [
+            2,
+            4
+          ],
+          "goal": [
+            4,
+            5
+          ],
+          "distance": 23,
+          "seed": 20261288,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-081",
+          "start": [
+            7,
+            7
+          ],
+          "goal": [
+            1,
+            0
+          ],
+          "distance": 29,
+          "seed": 20261289,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-082",
+          "start": [
+            1,
+            0
+          ],
+          "goal": [
+            5,
+            3
+          ],
+          "distance": 15,
+          "seed": 20261290,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-083",
+          "start": [
+            6,
+            1
+          ],
+          "goal": [
+            0,
+            4
+          ],
+          "distance": 31,
+          "seed": 20261291,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-084",
+          "start": [
+            5,
+            0
+          ],
+          "goal": [
+            1,
+            3
+          ],
+          "distance": 35,
+          "seed": 20261292,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-085",
+          "start": [
+            6,
+            0
+          ],
+          "goal": [
+            4,
+            5
+          ],
+          "distance": 11,
+          "seed": 20261293,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-086",
+          "start": [
+            7,
+            6
+          ],
+          "goal": [
+            7,
+            0
+          ],
+          "distance": 18,
+          "seed": 20261294,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-087",
+          "start": [
+            4,
+            1
+          ],
+          "goal": [
+            1,
+            6
+          ],
+          "distance": 28,
+          "seed": 20261295,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-088",
+          "start": [
+            4,
+            2
+          ],
+          "goal": [
+            1,
+            5
+          ],
+          "distance": 26,
+          "seed": 20261296,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-089",
+          "start": [
+            1,
+            5
+          ],
+          "goal": [
+            7,
+            5
+          ],
+          "distance": 14,
+          "seed": 20261297,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-090",
+          "start": [
+            3,
+            3
+          ],
+          "goal": [
+            6,
+            5
+          ],
+          "distance": 13,
+          "seed": 20261298,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-091",
+          "start": [
+            2,
+            6
+          ],
+          "goal": [
+            4,
+            1
+          ],
+          "distance": 23,
+          "seed": 20261299,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-092",
+          "start": [
+            1,
+            2
+          ],
+          "goal": [
+            3,
+            7
+          ],
+          "distance": 33,
+          "seed": 20261300,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-093",
+          "start": [
+            5,
+            4
+          ],
+          "goal": [
+            2,
+            3
+          ],
+          "distance": 22,
+          "seed": 20261301,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-094",
+          "start": [
+            6,
+            3
+          ],
+          "goal": [
+            6,
+            1
+          ],
+          "distance": 10,
+          "seed": 20261302,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-095",
+          "start": [
+            1,
+            6
+          ],
+          "goal": [
+            5,
+            7
+          ],
+          "distance": 17,
+          "seed": 20261303,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-096",
+          "start": [
+            1,
+            1
+          ],
+          "goal": [
+            0,
+            1
+          ],
+          "distance": 45,
+          "seed": 20261304,
+          "heading": 4.71238898038469
+        },
+        {
+          "episode_id": "miniworld-097",
+          "start": [
+            7,
+            5
+          ],
+          "goal": [
+            0,
+            3
+          ],
+          "distance": 17,
+          "seed": 20261305,
+          "heading": 0.0
+        },
+        {
+          "episode_id": "miniworld-098",
+          "start": [
+            0,
+            6
+          ],
+          "goal": [
+            4,
+            5
+          ],
+          "distance": 21,
+          "seed": 20261306,
+          "heading": 1.5707963267948966
+        },
+        {
+          "episode_id": "miniworld-099",
+          "start": [
+            1,
+            4
+          ],
+          "goal": [
+            1,
+            2
+          ],
+          "distance": 40,
+          "seed": 20261307,
+          "heading": 3.141592653589793
+        },
+        {
+          "episode_id": "miniworld-100",
+          "start": [
+            0,
+            4
+          ],
+          "goal": [
+            4,
+            3
+          ],
+          "distance": 25,
+          "seed": 20261308,
+          "heading": 4.71238898038469
+        }
+      ]
+    }
+  },
+  "manifest_sha256": "0bb0ca2183ff992c12205d87d5c1aea53d122757776d18433ce40769132d0171"
+}

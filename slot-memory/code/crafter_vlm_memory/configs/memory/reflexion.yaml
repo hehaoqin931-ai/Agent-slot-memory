@@ -1,0 +1,5 @@
+backend: "reflexion"
+max_memory_tokens: 600
+top_k: 6
+reflexion_max_rules: 15
+reflexion_ineffective_trigger: 5

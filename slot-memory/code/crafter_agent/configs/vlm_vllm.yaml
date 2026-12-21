@@ -1,0 +1,4 @@
+vlm:
+  backend: vllm
+  base_url: "${VLM_BASE_URL}"
+  model: "${VLM_MODEL}"

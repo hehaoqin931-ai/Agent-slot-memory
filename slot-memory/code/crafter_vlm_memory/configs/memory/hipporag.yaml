@@ -1,0 +1,3 @@
+backend: "hipporag"
+max_memory_tokens: 600
+top_k: 6

@@ -1,0 +1,11 @@
+invocation:
+  mode: react_tool_call
+  react_protocol: structured_json_react
+  max_react_turns: 3
+  token_budget_mode: shared_600
+  header_max_tokens: 80
+  total_tool_budget_tokens: 600
+vlm:
+  enable_thinking: false
+  temperature: 0.2
+  max_tokens: 280

@@ -1,0 +1,9 @@
+crafter==1.8.3
+httpx>=0.27
+networkx>=3.2
+numpy>=1.26
+Pillow>=10
+pydantic>=2.7,<3
+PyYAML>=6
+scipy>=1.12
+torch>=2.3

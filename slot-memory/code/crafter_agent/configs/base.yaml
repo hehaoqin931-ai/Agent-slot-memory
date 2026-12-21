@@ -1,0 +1,23 @@
+experiment:
+  name: crafter_slot_agent_bench
+  output_dir: runs/crafter_slot_agent
+  seeds: [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+  max_steps_per_episode: 200
+  cross_episode_memory: true
+env:
+  image_size: 256
+  include_hud_summary: true
+vlm:
+  model: gpt-4o
+  backend: openai
+  base_url: "${VLM_BASE_URL}"
+  temperature: 0.2
+  max_retries: 2
+  enable_thinking: false
+memory:
+  backend: slot_memory
+  embedding_name: all-MiniLM-L6-v2
+  enable_maintenance: true
+  enable_recall: true
+invocation:
+  mode: passive_structured

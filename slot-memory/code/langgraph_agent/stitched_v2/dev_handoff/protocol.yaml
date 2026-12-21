@@ -1,0 +1,133 @@
+# Design contract for a future runner. No current CLI dependency.
+protocol: slot_memory_v2
+reference_commit: b9cec1853cd6806488936c232ccb048c78564085
+scope: development
+run_test_by_default: false
+domain: minigrid
+manifest:
+  format: stitched_v1
+  engine_version: "3.1.0"
+  layout_dev: [31001, 31002, 31003, 31004]
+  first_test_seed: 41001
+  test_layout_count: 32
+  order_seed_increment: 100000
+  candidate_trials: 240
+  max_candidate_trials: 960
+  unique_layout_geometry: true
+  cells: {low: [1, 4], mid: [5, 9], high: [10, null]}
+  per_stratum_per_layout: 8
+  query_budget: "ceil(1.3 * optimal_primitive_actions) + 2"
+  disclose_start_correspondence: true
+  disclose_oracle: false
+  trial_key: [domain, layout_sha256, trial_id]
+  freeze_bank_during_query: true
+  query_write_scope: temporary
+model:
+  checkpoint: ea2bd8b1e741402c9c5c4f39f367c385
+  name: Qwen3.5-9B
+  inference_seed: 20261210
+  temperature: 0
+  window: 4
+  memory_batch: 4
+  memory_bytes: 12288
+  writer_prompt: landmark_schema_v3
+  writer_max_tokens: 1536
+  actor_max_tokens_navigation: 64
+  actor_max_tokens_scienceworld: 1024
+  actor_mode_navigation: json_line
+  frozen: true
+regression:
+  exact_rgb_short: 43
+  exact_rgb_vote: 60
+  structure_short: 38
+  structure_vote: 79
+  oracle: 96
+  check_first_frame: true
+  tie_break: [length, source_step, dest_step]
+ranking:
+  main_input: structure_cached_llm_public_history
+  candidate_rule: exact_structure
+  schema_only_k: 5
+  main_arms: [V, G, R, T, L, G_weak]
+  other_arms: [S, V1, O]
+  graph_weights: {votes: 0.60, static: 0.20, consistency: 0.20}
+  phase_weight: 0.25
+  history_steps: 3
+  phase_gate_primary: false
+  reject_geometry_conflicts_primary: false
+  merge_before_scoring: false
+  allow_inferred_edges_primary: false
+  preserve_full_plan: true
+  preview_actions: 3
+binding:
+  seeds: [0, 1, 2]
+  primary_seed: 0
+  slots: 8
+  optimizer: AdamW
+  learning_rate: 0.003
+  transition_temperature: 0.08
+  macro_training: false
+  demos: 2
+  fresh_per_demo: 1
+  extra_updates: 64
+  batch_size: 16
+  sampler: resample
+  weak_alignment:
+    weight: 0.25
+    max_triplets: 8
+    margin: 0.1
+    temperature: 0.1
+    leave_out_cell: true
+    min_support: 2
+    min_lead: 2
+probes:
+  independent_walks_per_trial: 2
+  walk_actions: 16
+  action_probability: {FORWARD: 0.6, LEFT: 0.2, RIGHT: 0.2}
+  horizons: [1, 3, 5]
+  fixed_prefix_per_trial_max: 4
+  actor_conditions: [W, TXT, "O+", "O-", G, L]
+  closed_loop: [W, TXT, "O+", G, L]
+scaling:
+  fixed_experience:
+    N: [2, 8]
+    updates_after_fresh: [0, 4, 16, 64, 256]
+    samplers: [fixed, resample]
+  fixed_compute:
+    N: [2, 4, 8, 16, 32]
+    fresh_steps: 0
+    total_updates: 96
+    batch_size: 16
+  continual:
+    N: [2, 4, 8, 16, 32]
+    fresh_per_demo: 1
+    replay_per_demo: 4
+scienceworld:
+  tasks: [find-living-thing, find-non-living-thing, measure-melting-point-known-substance, boil]
+  dev_queries_per_task: 4
+  max_prefix_per_query: 3
+  max_candidates: 8
+  inference_horizon: 1
+  replay_updates: [16, 512]
+  step_limit: 100
+  prompt: v2
+  closed_loop_mode: free_form
+statistics:
+  primary: L_minus_G_script_success
+  unit: layout_sha256
+  alpha_two_sided: 0.05
+  bootstrap: 10000
+  sign_flip: 100000
+  seed: 20261212
+  secondary_adjust: holm
+  secondary:
+    - L_minus_R_script
+    - L_minus_V_script
+    - L_minus_G_weak_script
+    - T_minus_R_unseen_edge_top1
+    - oracle_plus_minus_window_action
+    - L_minus_G_actor_success
+    - U64_minus_U0_N2_L
+    - resample_minus_fixed_U64_N2_L
+    - N16_minus_N2_equal_compute_L
+

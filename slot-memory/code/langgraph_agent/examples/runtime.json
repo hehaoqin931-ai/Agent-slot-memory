@@ -1,0 +1,16 @@
+{
+  "endpoints": [
+    {"name": "gpu0", "base_url": "http://127.0.0.1:8000/v1", "model": "qwen3p5", "backend": "vllm", "policy_version": "frozen-checkpoint", "max_concurrency": 32},
+    {"name": "gpu1", "base_url": "http://127.0.0.1:8001/v1", "model": "qwen3p5", "backend": "vllm", "policy_version": "frozen-checkpoint", "max_concurrency": 32}
+  ],
+  "actor": {"max_tokens": 160, "temperature": 0.0, "top_p": 1.0, "thinking": false},
+  "summarizer": {"max_tokens": 1536, "temperature": 0.0, "top_p": 1.0, "thinking": false},
+  "environment_workers": 32,
+  "max_batch_size": 32,
+  "max_batch_wait_ms": 8,
+  "max_inflight_batches": 4,
+  "window": 4,
+  "memory_enabled": true,
+  "memory_batch": 4,
+  "memory_failure_policy": "retain"
+}

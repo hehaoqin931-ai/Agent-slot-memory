@@ -1,0 +1,6 @@
+invocation:
+  mode: passive_structured
+  memory_budget_tokens: 600
+vlm:
+  temperature: 0.2
+  max_tokens: 400

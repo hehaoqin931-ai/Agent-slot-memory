@@ -1,0 +1,47 @@
+experiment:
+  name: crafter_unified_within_seed_v2
+  protocol: within_seed_continual
+  seeds: [100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115]
+  episodes_per_seed: 5
+  max_steps_per_episode: 200
+  seed_workers: 8
+  continual_within_seed: true
+vlm:
+  backend: vllm
+  model: "${VLM_MODEL}"
+  base_url: "${VLM_BASE_URL}"
+  tokenizer: "${VLM_TOKENIZER}"
+  invocation_mode: auto_inject
+  enable_thinking: false
+  temperature: 0.2
+  thinking_budget: 1024
+  perception_tokens: 128
+  auto_inject_decision_tokens: 192
+  react_turn_tokens: 320
+  thinking_answer_reserve: 256
+  max_react_turns: 3
+  max_retries_per_turn: 1
+memory:
+  backend: slot_memory
+  enable_recall: true
+  total_memory_budget_tokens: 600
+  embedder: all-MiniLM-L6-v2
+slot_memory:
+  slots: 8
+  transition_model: matrix
+  soft_temperature: 0.08
+  min_soft_confidence: 0.55
+  max_chord_distance: 0.65
+  max_margin_ratio: 0.70
+  consistency_cos_threshold: 0.75
+  rollout_depth: 2
+  beam_width: 4
+  memory_batch: 8
+  online_replay_steps: 16
+  episode_replay_steps: 256
+  replay_batch_size: 64
+  per_alpha: 0.6
+  per_beta_start: 0.4
+  per_beta_end: 1.0
+  replay_capacity: 4096
+  learning_rate: 0.003

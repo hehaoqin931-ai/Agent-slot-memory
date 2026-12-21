@@ -1,0 +1,22 @@
+slot_memory:
+  slots: 8
+  transition_model: matrix
+  readout_mode: soft_k
+  soft_k: 3
+  soft_temperature: 0.08
+  min_soft_confidence: 0.55
+  max_inferred_distance: 0.65
+  margin_ratio: 0.70
+  warmup_steps: 16
+  enable_inferred: true
+  enable_phase: true
+  layout_persistent: false
+  memory_batch: 4
+  online_updates: 4
+  episode_replay_passes: 32
+  replay_capacity: 2048
+  replay_batch_size: 32
+  learning_rate: 0.003
+  dedup_cosine_threshold: 0.88
+  spatial_stale_manhattan: 2
+  max_items_per_category: 200

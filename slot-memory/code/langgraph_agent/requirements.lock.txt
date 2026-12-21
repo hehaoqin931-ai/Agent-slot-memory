@@ -1,0 +1,12 @@
+# Versions exercised by local controller tests (Python 3.11).
+langgraph==1.2.24
+langgraph-checkpoint==4.3.2
+langgraph-checkpoint-sqlite==3.1.3
+langgraph-sdk==0.4.14
+langgraph-prebuilt==1.1.3
+langchain-core==1.8.5
+httpx==0.28.1
+jsonschema==4.26.0
+numpy==2.4.6
+Pillow==12.3.0
+py4j==0.10.9.9

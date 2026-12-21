@@ -1,0 +1,29 @@
+[
+  {
+    "episode_id": "mw-000",
+    "environment": "miniworld",
+    "task": "Find and reach the red cube.",
+    "variation": 0,
+    "seed": 0,
+    "max_steps": 1024,
+    "options": {
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        3,
+        1
+      ],
+      "heading": 0.0,
+      "env_config": {
+        "action_mode": "junction",
+        "turn_step_deg": 45.0,
+        "forward_step": 1.0,
+        "scan_turns": 8,
+        "rows": 5,
+        "cols": 5
+      }
+    }
+  }
+]

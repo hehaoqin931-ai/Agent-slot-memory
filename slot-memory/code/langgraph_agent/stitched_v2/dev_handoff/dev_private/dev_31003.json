@@ -1,0 +1,2468 @@
+{
+  "domains": {
+    "minigrid": {
+      "env_config": {
+        "layout_seed": 31003
+      },
+      "layout_sha256": "db5abda4d9b5ea391f948d294c3438db4f9af37d8e9f79ea81df26519b9a0bf1",
+      "trials": [
+        {
+          "demo_1": {
+            "actions": [
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              13,
+              1
+            ],
+            "heading": 2,
+            "start": [
+              4,
+              4
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              16,
+              16
+            ],
+            "heading": 1,
+            "start": [
+              15,
+              4
+            ]
+          },
+          "junction": [
+            7,
+            7
+          ],
+          "query": {
+            "decision_limit": 39,
+            "goal": [
+              16,
+              16
+            ],
+            "heading": 2,
+            "optimal_action_steps": 28,
+            "optimal_cell_distance": 24,
+            "start": [
+              4,
+              4
+            ],
+            "stitched_action_steps": 32
+          },
+          "trial_id": "minigrid-stitched-001"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              5,
+              5
+            ],
+            "heading": 0,
+            "start": [
+              8,
+              16
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              3,
+              10
+            ],
+            "heading": 0,
+            "start": [
+              10,
+              11
+            ]
+          },
+          "junction": [
+            5,
+            15
+          ],
+          "query": {
+            "decision_limit": 19,
+            "goal": [
+              3,
+              10
+            ],
+            "heading": 0,
+            "optimal_action_steps": 13,
+            "optimal_cell_distance": 11,
+            "start": [
+              8,
+              16
+            ],
+            "stitched_action_steps": 16
+          },
+          "trial_id": "minigrid-stitched-002"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              8,
+              4
+            ],
+            "heading": 0,
+            "start": [
+              16,
+              17
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              5,
+              3
+            ],
+            "heading": 3,
+            "start": [
+              14,
+              12
+            ]
+          },
+          "junction": [
+            11,
+            5
+          ],
+          "query": {
+            "decision_limit": 40,
+            "goal": [
+              5,
+              3
+            ],
+            "heading": 0,
+            "optimal_action_steps": 29,
+            "optimal_cell_distance": 25,
+            "start": [
+              16,
+              17
+            ],
+            "stitched_action_steps": 36
+          },
+          "trial_id": "minigrid-stitched-003"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              17,
+              11
+            ],
+            "heading": 3,
+            "start": [
+              3,
+              6
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "LEFT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              6,
+              15
+            ],
+            "heading": 3,
+            "start": [
+              11,
+              3
+            ]
+          },
+          "junction": [
+            6,
+            11
+          ],
+          "query": {
+            "decision_limit": 27,
+            "goal": [
+              6,
+              15
+            ],
+            "heading": 3,
+            "optimal_action_steps": 19,
+            "optimal_cell_distance": 16,
+            "start": [
+              3,
+              6
+            ],
+            "stitched_action_steps": 22
+          },
+          "trial_id": "minigrid-stitched-004"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD"
+            ],
+            "goal": [
+              1,
+              7
+            ],
+            "heading": 3,
+            "start": [
+              12,
+              12
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD"
+            ],
+            "goal": [
+              6,
+              12
+            ],
+            "heading": 0,
+            "start": [
+              14,
+              17
+            ]
+          },
+          "junction": [
+            7,
+            12
+          ],
+          "query": {
+            "decision_limit": 21,
+            "goal": [
+              6,
+              12
+            ],
+            "heading": 3,
+            "optimal_action_steps": 14,
+            "optimal_cell_distance": 10,
+            "start": [
+              12,
+              12
+            ],
+            "stitched_action_steps": 15
+          },
+          "trial_id": "minigrid-stitched-005"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              3,
+              17
+            ],
+            "heading": 0,
+            "start": [
+              11,
+              10
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD"
+            ],
+            "goal": [
+              4,
+              15
+            ],
+            "heading": 3,
+            "start": [
+              12,
+              14
+            ]
+          },
+          "junction": [
+            11,
+            13
+          ],
+          "query": {
+            "decision_limit": 22,
+            "goal": [
+              4,
+              15
+            ],
+            "heading": 0,
+            "optimal_action_steps": 15,
+            "optimal_cell_distance": 12,
+            "start": [
+              11,
+              10
+            ],
+            "stitched_action_steps": 17
+          },
+          "trial_id": "minigrid-stitched-006"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              16,
+              12
+            ],
+            "heading": 1,
+            "start": [
+              1,
+              15
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD"
+            ],
+            "goal": [
+              7,
+              7
+            ],
+            "heading": 3,
+            "start": [
+              17,
+              13
+            ]
+          },
+          "junction": [
+            5,
+            11
+          ],
+          "query": {
+            "decision_limit": 27,
+            "goal": [
+              7,
+              7
+            ],
+            "heading": 1,
+            "optimal_action_steps": 19,
+            "optimal_cell_distance": 16,
+            "start": [
+              1,
+              15
+            ],
+            "stitched_action_steps": 24
+          },
+          "trial_id": "minigrid-stitched-007"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              10,
+              17
+            ],
+            "heading": 1,
+            "start": [
+              1,
+              2
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD"
+            ],
+            "goal": [
+              6,
+              14
+            ],
+            "heading": 3,
+            "start": [
+              12,
+              2
+            ]
+          },
+          "junction": [
+            7,
+            14
+          ],
+          "query": {
+            "decision_limit": 34,
+            "goal": [
+              6,
+              14
+            ],
+            "heading": 1,
+            "optimal_action_steps": 24,
+            "optimal_cell_distance": 21,
+            "start": [
+              1,
+              2
+            ],
+            "stitched_action_steps": 26
+          },
+          "trial_id": "minigrid-stitched-008"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              12,
+              3
+            ],
+            "heading": 1,
+            "start": [
+              2,
+              14
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              5,
+              5
+            ],
+            "heading": 1,
+            "start": [
+              10,
+              17
+            ]
+          },
+          "junction": [
+            4,
+            12
+          ],
+          "query": {
+            "decision_limit": 30,
+            "goal": [
+              5,
+              5
+            ],
+            "heading": 1,
+            "optimal_action_steps": 21,
+            "optimal_cell_distance": 18,
+            "start": [
+              2,
+              14
+            ],
+            "stitched_action_steps": 26
+          },
+          "trial_id": "minigrid-stitched-009"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              10,
+              1
+            ],
+            "heading": 0,
+            "start": [
+              3,
+              10
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              15,
+              7
+            ],
+            "heading": 0,
+            "start": [
+              14,
+              15
+            ]
+          },
+          "junction": [
+            8,
+            10
+          ],
+          "query": {
+            "decision_limit": 25,
+            "goal": [
+              15,
+              7
+            ],
+            "heading": 0,
+            "optimal_action_steps": 17,
+            "optimal_cell_distance": 15,
+            "start": [
+              3,
+              10
+            ],
+            "stitched_action_steps": 17
+          },
+          "trial_id": "minigrid-stitched-010"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              5,
+              6
+            ],
+            "heading": 1,
+            "start": [
+              2,
+              1
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              2,
+              10
+            ],
+            "heading": 2,
+            "start": [
+              2,
+              2
+            ]
+          },
+          "junction": [
+            3,
+            2
+          ],
+          "query": {
+            "decision_limit": 34,
+            "goal": [
+              2,
+              10
+            ],
+            "heading": 1,
+            "optimal_action_steps": 24,
+            "optimal_cell_distance": 21,
+            "start": [
+              2,
+              1
+            ],
+            "stitched_action_steps": 26
+          },
+          "trial_id": "minigrid-stitched-011"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              4,
+              1
+            ],
+            "heading": 3,
+            "start": [
+              12,
+              14
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD"
+            ],
+            "goal": [
+              2,
+              4
+            ],
+            "heading": 1,
+            "start": [
+              2,
+              15
+            ]
+          },
+          "junction": [
+            7,
+            3
+          ],
+          "query": {
+            "decision_limit": 32,
+            "goal": [
+              2,
+              4
+            ],
+            "heading": 3,
+            "optimal_action_steps": 23,
+            "optimal_cell_distance": 20,
+            "start": [
+              12,
+              14
+            ],
+            "stitched_action_steps": 28
+          },
+          "trial_id": "minigrid-stitched-012"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              17,
+              8
+            ],
+            "heading": 0,
+            "start": [
+              7,
+              7
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              13,
+              16
+            ],
+            "heading": 0,
+            "start": [
+              6,
+              16
+            ]
+          },
+          "junction": [
+            8,
+            14
+          ],
+          "query": {
+            "decision_limit": 25,
+            "goal": [
+              13,
+              16
+            ],
+            "heading": 0,
+            "optimal_action_steps": 17,
+            "optimal_cell_distance": 15,
+            "start": [
+              7,
+              7
+            ],
+            "stitched_action_steps": 21
+          },
+          "trial_id": "minigrid-stitched-014"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              13,
+              4
+            ],
+            "heading": 0,
+            "start": [
+              4,
+              1
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              1,
+              12
+            ],
+            "heading": 2,
+            "start": [
+              2,
+              5
+            ]
+          },
+          "junction": [
+            3,
+            5
+          ],
+          "query": {
+            "decision_limit": 34,
+            "goal": [
+              1,
+              12
+            ],
+            "heading": 0,
+            "optimal_action_steps": 24,
+            "optimal_cell_distance": 22,
+            "start": [
+              4,
+              1
+            ],
+            "stitched_action_steps": 31
+          },
+          "trial_id": "minigrid-stitched-015"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              3,
+              16
+            ],
+            "heading": 3,
+            "start": [
+              16,
+              15
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD"
+            ],
+            "goal": [
+              4,
+              13
+            ],
+            "heading": 3,
+            "start": [
+              17,
+              16
+            ]
+          },
+          "junction": [
+            12,
+            13
+          ],
+          "query": {
+            "decision_limit": 23,
+            "goal": [
+              4,
+              13
+            ],
+            "heading": 3,
+            "optimal_action_steps": 16,
+            "optimal_cell_distance": 14,
+            "start": [
+              16,
+              15
+            ],
+            "stitched_action_steps": 22
+          },
+          "trial_id": "minigrid-stitched-016"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              17,
+              3
+            ],
+            "heading": 2,
+            "start": [
+              17,
+              14
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              6,
+              1
+            ],
+            "heading": 2,
+            "start": [
+              15,
+              14
+            ]
+          },
+          "junction": [
+            7,
+            7
+          ],
+          "query": {
+            "decision_limit": 36,
+            "goal": [
+              6,
+              1
+            ],
+            "heading": 2,
+            "optimal_action_steps": 26,
+            "optimal_cell_distance": 24,
+            "start": [
+              17,
+              14
+            ],
+            "stitched_action_steps": 29
+          },
+          "trial_id": "minigrid-stitched-018"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD"
+            ],
+            "goal": [
+              12,
+              12
+            ],
+            "heading": 2,
+            "start": [
+              7,
+              15
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              4,
+              2
+            ],
+            "heading": 2,
+            "start": [
+              17,
+              7
+            ]
+          },
+          "junction": [
+            7,
+            7
+          ],
+          "query": {
+            "decision_limit": 31,
+            "goal": [
+              4,
+              2
+            ],
+            "heading": 2,
+            "optimal_action_steps": 22,
+            "optimal_cell_distance": 18,
+            "start": [
+              7,
+              15
+            ],
+            "stitched_action_steps": 25
+          },
+          "trial_id": "minigrid-stitched-019"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              2,
+              17
+            ],
+            "heading": 2,
+            "start": [
+              12,
+              17
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              3,
+              17
+            ],
+            "heading": 2,
+            "start": [
+              17,
+              12
+            ]
+          },
+          "junction": [
+            11,
+            16
+          ],
+          "query": {
+            "decision_limit": 26,
+            "goal": [
+              3,
+              17
+            ],
+            "heading": 2,
+            "optimal_action_steps": 18,
+            "optimal_cell_distance": 15,
+            "start": [
+              12,
+              17
+            ],
+            "stitched_action_steps": 20
+          },
+          "trial_id": "minigrid-stitched-022"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              14,
+              3
+            ],
+            "heading": 1,
+            "start": [
+              4,
+              13
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              16,
+              1
+            ],
+            "heading": 1,
+            "start": [
+              1,
+              13
+            ]
+          },
+          "junction": [
+            11,
+            8
+          ],
+          "query": {
+            "decision_limit": 39,
+            "goal": [
+              16,
+              1
+            ],
+            "heading": 1,
+            "optimal_action_steps": 28,
+            "optimal_cell_distance": 24,
+            "start": [
+              4,
+              13
+            ],
+            "stitched_action_steps": 35
+          },
+          "trial_id": "minigrid-stitched-024"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD"
+            ],
+            "goal": [
+              4,
+              7
+            ],
+            "heading": 2,
+            "start": [
+              6,
+              2
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              17,
+              17
+            ],
+            "heading": 0,
+            "start": [
+              15,
+              10
+            ]
+          },
+          "junction": [
+            6,
+            8
+          ],
+          "query": {
+            "decision_limit": 41,
+            "goal": [
+              17,
+              17
+            ],
+            "heading": 2,
+            "optimal_action_steps": 30,
+            "optimal_cell_distance": 26,
+            "start": [
+              6,
+              2
+            ],
+            "stitched_action_steps": 32
+          },
+          "trial_id": "minigrid-stitched-025"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "LEFT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              6,
+              7
+            ],
+            "heading": 0,
+            "start": [
+              14,
+              17
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              15,
+              1
+            ],
+            "heading": 1,
+            "start": [
+              7,
+              13
+            ]
+          },
+          "junction": [
+            11,
+            11
+          ],
+          "query": {
+            "decision_limit": 38,
+            "goal": [
+              15,
+              1
+            ],
+            "heading": 0,
+            "optimal_action_steps": 27,
+            "optimal_cell_distance": 23,
+            "start": [
+              14,
+              17
+            ],
+            "stitched_action_steps": 27
+          },
+          "trial_id": "minigrid-stitched-027"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              17,
+              13
+            ],
+            "heading": 1,
+            "start": [
+              7,
+              1
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              3,
+              7
+            ],
+            "heading": 3,
+            "start": [
+              6,
+              16
+            ]
+          },
+          "junction": [
+            6,
+            5
+          ],
+          "query": {
+            "decision_limit": 17,
+            "goal": [
+              3,
+              7
+            ],
+            "heading": 1,
+            "optimal_action_steps": 11,
+            "optimal_cell_distance": 10,
+            "start": [
+              7,
+              1
+            ],
+            "stitched_action_steps": 14
+          },
+          "trial_id": "minigrid-stitched-031"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              1,
+              12
+            ],
+            "heading": 3,
+            "start": [
+              12,
+              7
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              5,
+              2
+            ],
+            "heading": 1,
+            "start": [
+              13,
+              8
+            ]
+          },
+          "junction": [
+            11,
+            7
+          ],
+          "query": {
+            "decision_limit": 21,
+            "goal": [
+              5,
+              2
+            ],
+            "heading": 3,
+            "optimal_action_steps": 14,
+            "optimal_cell_distance": 12,
+            "start": [
+              12,
+              7
+            ],
+            "stitched_action_steps": 14
+          },
+          "trial_id": "minigrid-stitched-034"
+        },
+        {
+          "demo_1": {
+            "actions": [
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD"
+            ],
+            "goal": [
+              4,
+              6
+            ],
+            "heading": 2,
+            "start": [
+              15,
+              15
+            ]
+          },
+          "demo_2": {
+            "actions": [
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "LEFT",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "FORWARD",
+              "RIGHT",
+              "FORWARD",
+              "FORWARD"
+            ],
+            "goal": [
+              5,
+              5
+            ],
+            "heading": 1,
+            "start": [
+              15,
+              14
+            ]
+          },
+          "junction": [
+            10,
+            12
+          ],
+          "query": {
+            "decision_limit": 32,
+            "goal": [
+              5,
+              5
+            ],
+            "heading": 2,
+            "optimal_action_steps": 23,
+            "optimal_cell_distance": 20,
+            "start": [
+              15,
+              15
+            ],
+            "stitched_action_steps": 29
+          },
+          "trial_id": "minigrid-stitched-035"
+        }
+      ]
+    }
+  },
+  "layout_seed": 31003,
+  "manifest_sha256": "b148f259a42cb07c630fa425469fa330ee4f2106298dfe1448712b6b74d8639e",
+  "order_seed": 131003,
+  "protocol": "stitched_v1",
+  "schema_version": 1,
+  "trials_per_domain": 24
+}

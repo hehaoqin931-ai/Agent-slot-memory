@@ -1,0 +1,6192 @@
+{
+  "layout_sha256": "48ee2244be0f96862df2a6f8380c83b99d1e9b7a41854c4786ece10b1aeaabf3",
+  "environment_contract": {
+    "env": {
+      "rows": 8,
+      "cols": 8,
+      "room_size": 3.0,
+      "gap": 0.25,
+      "layout_seed": 20261119,
+      "forward_step": 1.0,
+      "forward_drift": 0.0,
+      "turn_step_deg": 45.0,
+      "action_mode": "junction",
+      "obs_size": 224,
+      "episode_cap": 1024,
+      "area_grid": 0.5,
+      "beta": 0.25,
+      "goal_reward": 1.0,
+      "fov_deg": 60.0,
+      "min_visible_fraction": 0.6,
+      "navigation_align_deg": 7.5,
+      "waypoint_tolerance": 0.22,
+      "route_tolerance": 0.35,
+      "scan_turns": 8,
+      "stuck_limit": 6,
+      "step_penalty": 0.2
+    },
+    "layout_sha256": "48ee2244be0f96862df2a6f8380c83b99d1e9b7a41854c4786ece10b1aeaabf3",
+    "marker_count": 44,
+    "marker_sha256": "3a0bc8f49e57f28164c6c3b392e1bafd2b42c923c07a76cafcafcf8f5c1dd814",
+    "renderer_sha256": "33441036c32a266773e3ed7421cf2ac5711ee87220c2b9c7e2a7bb7b8ad18f71"
+  },
+  "data_split_seed": 20261124,
+  "manifest_seed": 20261130,
+  "source_split": "test",
+  "exclusion_pair_count": 45,
+  "unique_confirmation_pairs": 128,
+  "repeats_per_pair": 3,
+  "heading_validation": "MiniWorld reset-tested",
+  "distance_bins": [
+    "1-4",
+    "5-8",
+    "9-12",
+    "13+"
+  ],
+  "episodes": [
+    {
+      "task_id": 0,
+      "start": [
+        0,
+        2
+      ],
+      "goal": [
+        0,
+        3
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113001,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 1
+    },
+    {
+      "task_id": 1,
+      "start": [
+        0,
+        2
+      ],
+      "goal": [
+        0,
+        3
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113002,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 1
+    },
+    {
+      "task_id": 2,
+      "start": [
+        0,
+        2
+      ],
+      "goal": [
+        0,
+        3
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113003,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 1
+    },
+    {
+      "task_id": 3,
+      "start": [
+        2,
+        3
+      ],
+      "goal": [
+        2,
+        4
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113004,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 1
+    },
+    {
+      "task_id": 4,
+      "start": [
+        2,
+        3
+      ],
+      "goal": [
+        2,
+        4
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113005,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 1
+    },
+    {
+      "task_id": 5,
+      "start": [
+        2,
+        3
+      ],
+      "goal": [
+        2,
+        4
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113006,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 1
+    },
+    {
+      "task_id": 6,
+      "start": [
+        4,
+        1
+      ],
+      "goal": [
+        4,
+        2
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113007,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 1
+    },
+    {
+      "task_id": 7,
+      "start": [
+        4,
+        1
+      ],
+      "goal": [
+        4,
+        2
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113008,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 1
+    },
+    {
+      "task_id": 8,
+      "start": [
+        4,
+        1
+      ],
+      "goal": [
+        4,
+        2
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113009,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 1
+    },
+    {
+      "task_id": 9,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        7,
+        7
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113010,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 1
+    },
+    {
+      "task_id": 10,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        7,
+        7
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113011,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 1
+    },
+    {
+      "task_id": 11,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        7,
+        7
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113012,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 1
+    },
+    {
+      "task_id": 12,
+      "start": [
+        0,
+        3
+      ],
+      "goal": [
+        2,
+        3
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113013,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 13,
+      "start": [
+        0,
+        3
+      ],
+      "goal": [
+        2,
+        3
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113014,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 14,
+      "start": [
+        0,
+        3
+      ],
+      "goal": [
+        2,
+        3
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113015,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 15,
+      "start": [
+        1,
+        4
+      ],
+      "goal": [
+        1,
+        6
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113016,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 16,
+      "start": [
+        1,
+        4
+      ],
+      "goal": [
+        1,
+        6
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113017,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 17,
+      "start": [
+        1,
+        4
+      ],
+      "goal": [
+        1,
+        6
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113018,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 18,
+      "start": [
+        1,
+        5
+      ],
+      "goal": [
+        0,
+        4
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113019,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 19,
+      "start": [
+        1,
+        5
+      ],
+      "goal": [
+        0,
+        4
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113020,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 20,
+      "start": [
+        1,
+        5
+      ],
+      "goal": [
+        0,
+        4
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113021,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 21,
+      "start": [
+        2,
+        2
+      ],
+      "goal": [
+        1,
+        1
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113022,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 22,
+      "start": [
+        2,
+        2
+      ],
+      "goal": [
+        1,
+        1
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113023,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 23,
+      "start": [
+        2,
+        2
+      ],
+      "goal": [
+        1,
+        1
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113024,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 24,
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113025,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 25,
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113026,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 26,
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113027,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 27,
+      "start": [
+        5,
+        1
+      ],
+      "goal": [
+        4,
+        2
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113028,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 28,
+      "start": [
+        5,
+        1
+      ],
+      "goal": [
+        4,
+        2
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113029,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 29,
+      "start": [
+        5,
+        1
+      ],
+      "goal": [
+        4,
+        2
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113030,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 30,
+      "start": [
+        5,
+        3
+      ],
+      "goal": [
+        5,
+        1
+      ],
+      "heading": 0.0,
+      "seed": 2026113031,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 31,
+      "start": [
+        5,
+        3
+      ],
+      "goal": [
+        5,
+        1
+      ],
+      "heading": 0.0,
+      "seed": 2026113032,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 32,
+      "start": [
+        5,
+        3
+      ],
+      "goal": [
+        5,
+        1
+      ],
+      "heading": 0.0,
+      "seed": 2026113033,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 33,
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        4,
+        6
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113034,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 34,
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        4,
+        6
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113035,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 35,
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        4,
+        6
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113036,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 36,
+      "start": [
+        6,
+        3
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "heading": 0.0,
+      "seed": 2026113037,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 37,
+      "start": [
+        6,
+        3
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "heading": 0.0,
+      "seed": 2026113038,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 38,
+      "start": [
+        6,
+        3
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "heading": 0.0,
+      "seed": 2026113039,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 39,
+      "start": [
+        6,
+        3
+      ],
+      "goal": [
+        7,
+        2
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113040,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 40,
+      "start": [
+        6,
+        3
+      ],
+      "goal": [
+        7,
+        2
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113041,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 41,
+      "start": [
+        6,
+        3
+      ],
+      "goal": [
+        7,
+        2
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113042,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 42,
+      "start": [
+        6,
+        5
+      ],
+      "goal": [
+        7,
+        6
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113043,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 43,
+      "start": [
+        6,
+        5
+      ],
+      "goal": [
+        7,
+        6
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113044,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 44,
+      "start": [
+        6,
+        5
+      ],
+      "goal": [
+        7,
+        6
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113045,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 45,
+      "start": [
+        7,
+        4
+      ],
+      "goal": [
+        7,
+        2
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113046,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 46,
+      "start": [
+        7,
+        4
+      ],
+      "goal": [
+        7,
+        2
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113047,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 47,
+      "start": [
+        7,
+        4
+      ],
+      "goal": [
+        7,
+        2
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113048,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 48,
+      "start": [
+        7,
+        6
+      ],
+      "goal": [
+        6,
+        7
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113049,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 49,
+      "start": [
+        7,
+        6
+      ],
+      "goal": [
+        6,
+        7
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113050,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 50,
+      "start": [
+        7,
+        6
+      ],
+      "goal": [
+        6,
+        7
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113051,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 2
+    },
+    {
+      "task_id": 51,
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        3,
+        4
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113052,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 52,
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        3,
+        4
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113053,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 53,
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        3,
+        4
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113054,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 54,
+      "start": [
+        1,
+        5
+      ],
+      "goal": [
+        0,
+        7
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113055,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 55,
+      "start": [
+        1,
+        5
+      ],
+      "goal": [
+        0,
+        7
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113056,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 56,
+      "start": [
+        1,
+        5
+      ],
+      "goal": [
+        0,
+        7
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113057,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 57,
+      "start": [
+        2,
+        3
+      ],
+      "goal": [
+        3,
+        5
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113058,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 58,
+      "start": [
+        2,
+        3
+      ],
+      "goal": [
+        3,
+        5
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113059,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 59,
+      "start": [
+        2,
+        3
+      ],
+      "goal": [
+        3,
+        5
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113060,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 60,
+      "start": [
+        2,
+        6
+      ],
+      "goal": [
+        0,
+        7
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113061,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 61,
+      "start": [
+        2,
+        6
+      ],
+      "goal": [
+        0,
+        7
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113062,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 62,
+      "start": [
+        2,
+        6
+      ],
+      "goal": [
+        0,
+        7
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113063,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 63,
+      "start": [
+        3,
+        5
+      ],
+      "goal": [
+        2,
+        7
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113064,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 64,
+      "start": [
+        3,
+        5
+      ],
+      "goal": [
+        2,
+        7
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113065,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 65,
+      "start": [
+        3,
+        5
+      ],
+      "goal": [
+        2,
+        7
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113066,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 66,
+      "start": [
+        4,
+        0
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113067,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 67,
+      "start": [
+        4,
+        0
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113068,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 68,
+      "start": [
+        4,
+        0
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113069,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 69,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113070,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 70,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113071,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 71,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113072,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 3
+    },
+    {
+      "task_id": 72,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        3,
+        6
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113073,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 73,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        3,
+        6
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113074,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 74,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        3,
+        6
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113075,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 75,
+      "start": [
+        1,
+        4
+      ],
+      "goal": [
+        0,
+        7
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113076,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 76,
+      "start": [
+        1,
+        4
+      ],
+      "goal": [
+        0,
+        7
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113077,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 77,
+      "start": [
+        1,
+        4
+      ],
+      "goal": [
+        0,
+        7
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113078,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 78,
+      "start": [
+        2,
+        7
+      ],
+      "goal": [
+        0,
+        5
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113079,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 79,
+      "start": [
+        2,
+        7
+      ],
+      "goal": [
+        0,
+        5
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113080,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 80,
+      "start": [
+        2,
+        7
+      ],
+      "goal": [
+        0,
+        5
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113081,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 81,
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        7,
+        5
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113082,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 82,
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        7,
+        5
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113083,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 83,
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        7,
+        5
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113084,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 84,
+      "start": [
+        6,
+        0
+      ],
+      "goal": [
+        3,
+        1
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113085,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 85,
+      "start": [
+        6,
+        0
+      ],
+      "goal": [
+        3,
+        1
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113086,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 86,
+      "start": [
+        6,
+        0
+      ],
+      "goal": [
+        3,
+        1
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113087,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 87,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        7,
+        4
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113088,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 88,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        7,
+        4
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113089,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 89,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        7,
+        4
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113090,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 90,
+      "start": [
+        7,
+        3
+      ],
+      "goal": [
+        7,
+        7
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113091,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 91,
+      "start": [
+        7,
+        3
+      ],
+      "goal": [
+        7,
+        7
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113092,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 92,
+      "start": [
+        7,
+        3
+      ],
+      "goal": [
+        7,
+        7
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113093,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 93,
+      "start": [
+        7,
+        6
+      ],
+      "goal": [
+        7,
+        2
+      ],
+      "heading": 0.0,
+      "seed": 2026113094,
+      "repeat": 0,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 94,
+      "start": [
+        7,
+        6
+      ],
+      "goal": [
+        7,
+        2
+      ],
+      "heading": 0.0,
+      "seed": 2026113095,
+      "repeat": 1,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 95,
+      "start": [
+        7,
+        6
+      ],
+      "goal": [
+        7,
+        2
+      ],
+      "heading": 0.0,
+      "seed": 2026113096,
+      "repeat": 2,
+      "distance_bin": 0,
+      "graph_distance": 4
+    },
+    {
+      "task_id": 96,
+      "start": [
+        0,
+        5
+      ],
+      "goal": [
+        3,
+        7
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113097,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 97,
+      "start": [
+        0,
+        5
+      ],
+      "goal": [
+        3,
+        7
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113098,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 98,
+      "start": [
+        0,
+        5
+      ],
+      "goal": [
+        3,
+        7
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113099,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 99,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        3,
+        5
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113100,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 100,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        3,
+        5
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113101,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 101,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        3,
+        5
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113102,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 102,
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        1,
+        1
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113103,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 103,
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        1,
+        1
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113104,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 104,
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        1,
+        1
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113105,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 105,
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113106,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 106,
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113107,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 107,
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113108,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 108,
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        7,
+        0
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113109,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 109,
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        7,
+        0
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113110,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 110,
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        7,
+        0
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113111,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 111,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        0,
+        7
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113112,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 112,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        0,
+        7
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113113,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 113,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        0,
+        7
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113114,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 114,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        7,
+        6
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113115,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 115,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        7,
+        6
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113116,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 116,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        7,
+        6
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113117,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 117,
+      "start": [
+        5,
+        2
+      ],
+      "goal": [
+        6,
+        0
+      ],
+      "heading": 0.0,
+      "seed": 2026113118,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 118,
+      "start": [
+        5,
+        2
+      ],
+      "goal": [
+        6,
+        0
+      ],
+      "heading": 0.0,
+      "seed": 2026113119,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 119,
+      "start": [
+        5,
+        2
+      ],
+      "goal": [
+        6,
+        0
+      ],
+      "heading": 0.0,
+      "seed": 2026113120,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 120,
+      "start": [
+        6,
+        5
+      ],
+      "goal": [
+        3,
+        7
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113121,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 121,
+      "start": [
+        6,
+        5
+      ],
+      "goal": [
+        3,
+        7
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113122,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 122,
+      "start": [
+        6,
+        5
+      ],
+      "goal": [
+        3,
+        7
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113123,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 123,
+      "start": [
+        7,
+        7
+      ],
+      "goal": [
+        5,
+        6
+      ],
+      "heading": 0.0,
+      "seed": 2026113124,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 124,
+      "start": [
+        7,
+        7
+      ],
+      "goal": [
+        5,
+        6
+      ],
+      "heading": 0.0,
+      "seed": 2026113125,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 125,
+      "start": [
+        7,
+        7
+      ],
+      "goal": [
+        5,
+        6
+      ],
+      "heading": 0.0,
+      "seed": 2026113126,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 5
+    },
+    {
+      "task_id": 126,
+      "start": [
+        0,
+        2
+      ],
+      "goal": [
+        3,
+        5
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113127,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 127,
+      "start": [
+        0,
+        2
+      ],
+      "goal": [
+        3,
+        5
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113128,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 128,
+      "start": [
+        0,
+        2
+      ],
+      "goal": [
+        3,
+        5
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113129,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 129,
+      "start": [
+        1,
+        7
+      ],
+      "goal": [
+        5,
+        5
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113130,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 130,
+      "start": [
+        1,
+        7
+      ],
+      "goal": [
+        5,
+        5
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113131,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 131,
+      "start": [
+        1,
+        7
+      ],
+      "goal": [
+        5,
+        5
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113132,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 132,
+      "start": [
+        2,
+        2
+      ],
+      "goal": [
+        6,
+        0
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113133,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 133,
+      "start": [
+        2,
+        2
+      ],
+      "goal": [
+        6,
+        0
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113134,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 134,
+      "start": [
+        2,
+        2
+      ],
+      "goal": [
+        6,
+        0
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113135,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 135,
+      "start": [
+        3,
+        5
+      ],
+      "goal": [
+        0,
+        2
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113136,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 136,
+      "start": [
+        3,
+        5
+      ],
+      "goal": [
+        0,
+        2
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113137,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 137,
+      "start": [
+        3,
+        5
+      ],
+      "goal": [
+        0,
+        2
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113138,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 138,
+      "start": [
+        4,
+        4
+      ],
+      "goal": [
+        5,
+        1
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113139,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 139,
+      "start": [
+        4,
+        4
+      ],
+      "goal": [
+        5,
+        1
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113140,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 140,
+      "start": [
+        4,
+        4
+      ],
+      "goal": [
+        5,
+        1
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113141,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 141,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        7,
+        7
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113142,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 142,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        7,
+        7
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113143,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 143,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        7,
+        7
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113144,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 144,
+      "start": [
+        5,
+        4
+      ],
+      "goal": [
+        7,
+        4
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113145,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 145,
+      "start": [
+        5,
+        4
+      ],
+      "goal": [
+        7,
+        4
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113146,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 146,
+      "start": [
+        5,
+        4
+      ],
+      "goal": [
+        7,
+        4
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113147,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 6
+    },
+    {
+      "task_id": 147,
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        4,
+        0
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113148,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 148,
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        4,
+        0
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113149,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 149,
+      "start": [
+        1,
+        0
+      ],
+      "goal": [
+        4,
+        0
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113150,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 150,
+      "start": [
+        2,
+        5
+      ],
+      "goal": [
+        0,
+        2
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113151,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 151,
+      "start": [
+        2,
+        5
+      ],
+      "goal": [
+        0,
+        2
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113152,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 152,
+      "start": [
+        2,
+        5
+      ],
+      "goal": [
+        0,
+        2
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113153,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 153,
+      "start": [
+        2,
+        6
+      ],
+      "goal": [
+        0,
+        3
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113154,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 154,
+      "start": [
+        2,
+        6
+      ],
+      "goal": [
+        0,
+        3
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113155,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 155,
+      "start": [
+        2,
+        6
+      ],
+      "goal": [
+        0,
+        3
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113156,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 156,
+      "start": [
+        3,
+        5
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113157,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 157,
+      "start": [
+        3,
+        5
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113158,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 158,
+      "start": [
+        3,
+        5
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113159,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 159,
+      "start": [
+        3,
+        6
+      ],
+      "goal": [
+        1,
+        5
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113160,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 160,
+      "start": [
+        3,
+        6
+      ],
+      "goal": [
+        1,
+        5
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113161,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 161,
+      "start": [
+        3,
+        6
+      ],
+      "goal": [
+        1,
+        5
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113162,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 162,
+      "start": [
+        3,
+        7
+      ],
+      "goal": [
+        7,
+        6
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113163,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 163,
+      "start": [
+        3,
+        7
+      ],
+      "goal": [
+        7,
+        6
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113164,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 164,
+      "start": [
+        3,
+        7
+      ],
+      "goal": [
+        7,
+        6
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113165,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 165,
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        5,
+        0
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113166,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 166,
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        5,
+        0
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113167,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 167,
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        5,
+        0
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113168,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 168,
+      "start": [
+        4,
+        4
+      ],
+      "goal": [
+        5,
+        2
+      ],
+      "heading": 0.0,
+      "seed": 2026113169,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 169,
+      "start": [
+        4,
+        4
+      ],
+      "goal": [
+        5,
+        2
+      ],
+      "heading": 0.0,
+      "seed": 2026113170,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 170,
+      "start": [
+        4,
+        4
+      ],
+      "goal": [
+        5,
+        2
+      ],
+      "heading": 0.0,
+      "seed": 2026113171,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 171,
+      "start": [
+        5,
+        6
+      ],
+      "goal": [
+        5,
+        7
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113172,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 172,
+      "start": [
+        5,
+        6
+      ],
+      "goal": [
+        5,
+        7
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113173,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 173,
+      "start": [
+        5,
+        6
+      ],
+      "goal": [
+        5,
+        7
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113174,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 174,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        3,
+        2
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113175,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 175,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        3,
+        2
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113176,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 176,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        3,
+        2
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113177,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 177,
+      "start": [
+        7,
+        3
+      ],
+      "goal": [
+        4,
+        3
+      ],
+      "heading": 0.0,
+      "seed": 2026113178,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 178,
+      "start": [
+        7,
+        3
+      ],
+      "goal": [
+        4,
+        3
+      ],
+      "heading": 0.0,
+      "seed": 2026113179,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 179,
+      "start": [
+        7,
+        3
+      ],
+      "goal": [
+        4,
+        3
+      ],
+      "heading": 0.0,
+      "seed": 2026113180,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 7
+    },
+    {
+      "task_id": 180,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        1,
+        5
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113181,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 8
+    },
+    {
+      "task_id": 181,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        1,
+        5
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113182,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 8
+    },
+    {
+      "task_id": 182,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        1,
+        5
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113183,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 8
+    },
+    {
+      "task_id": 183,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        5,
+        5
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113184,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 8
+    },
+    {
+      "task_id": 184,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        5,
+        5
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113185,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 8
+    },
+    {
+      "task_id": 185,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        5,
+        5
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113186,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 8
+    },
+    {
+      "task_id": 186,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        3,
+        6
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113187,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 8
+    },
+    {
+      "task_id": 187,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        3,
+        6
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113188,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 8
+    },
+    {
+      "task_id": 188,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        3,
+        6
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113189,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 8
+    },
+    {
+      "task_id": 189,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        6,
+        3
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113190,
+      "repeat": 0,
+      "distance_bin": 1,
+      "graph_distance": 8
+    },
+    {
+      "task_id": 190,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        6,
+        3
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113191,
+      "repeat": 1,
+      "distance_bin": 1,
+      "graph_distance": 8
+    },
+    {
+      "task_id": 191,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        6,
+        3
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113192,
+      "repeat": 2,
+      "distance_bin": 1,
+      "graph_distance": 8
+    },
+    {
+      "task_id": 192,
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        0,
+        7
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113193,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 193,
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        0,
+        7
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113194,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 194,
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        0,
+        7
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113195,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 195,
+      "start": [
+        1,
+        4
+      ],
+      "goal": [
+        4,
+        6
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113196,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 196,
+      "start": [
+        1,
+        4
+      ],
+      "goal": [
+        4,
+        6
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113197,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 197,
+      "start": [
+        1,
+        4
+      ],
+      "goal": [
+        4,
+        6
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113198,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 198,
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        4,
+        2
+      ],
+      "heading": 0.0,
+      "seed": 2026113199,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 199,
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        4,
+        2
+      ],
+      "heading": 0.0,
+      "seed": 2026113200,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 200,
+      "start": [
+        3,
+        0
+      ],
+      "goal": [
+        4,
+        2
+      ],
+      "heading": 0.0,
+      "seed": 2026113201,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 201,
+      "start": [
+        4,
+        5
+      ],
+      "goal": [
+        5,
+        3
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113202,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 202,
+      "start": [
+        4,
+        5
+      ],
+      "goal": [
+        5,
+        3
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113203,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 203,
+      "start": [
+        4,
+        5
+      ],
+      "goal": [
+        5,
+        3
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113204,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 204,
+      "start": [
+        5,
+        3
+      ],
+      "goal": [
+        4,
+        5
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113205,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 205,
+      "start": [
+        5,
+        3
+      ],
+      "goal": [
+        4,
+        5
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113206,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 206,
+      "start": [
+        5,
+        3
+      ],
+      "goal": [
+        4,
+        5
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113207,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 207,
+      "start": [
+        6,
+        6
+      ],
+      "goal": [
+        2,
+        5
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113208,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 208,
+      "start": [
+        6,
+        6
+      ],
+      "goal": [
+        2,
+        5
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113209,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 209,
+      "start": [
+        6,
+        6
+      ],
+      "goal": [
+        2,
+        5
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113210,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 210,
+      "start": [
+        6,
+        6
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113211,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 211,
+      "start": [
+        6,
+        6
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113212,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 212,
+      "start": [
+        6,
+        6
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113213,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 213,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        3,
+        7
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113214,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 214,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        3,
+        7
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113215,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 215,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        3,
+        7
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113216,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 9
+    },
+    {
+      "task_id": 216,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        0,
+        3
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113217,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 217,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        0,
+        3
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113218,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 218,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        0,
+        3
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113219,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 219,
+      "start": [
+        3,
+        7
+      ],
+      "goal": [
+        7,
+        3
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113220,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 220,
+      "start": [
+        3,
+        7
+      ],
+      "goal": [
+        7,
+        3
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113221,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 221,
+      "start": [
+        3,
+        7
+      ],
+      "goal": [
+        7,
+        3
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113222,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 222,
+      "start": [
+        4,
+        4
+      ],
+      "goal": [
+        6,
+        0
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113223,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 223,
+      "start": [
+        4,
+        4
+      ],
+      "goal": [
+        6,
+        0
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113224,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 224,
+      "start": [
+        4,
+        4
+      ],
+      "goal": [
+        6,
+        0
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113225,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 225,
+      "start": [
+        5,
+        0
+      ],
+      "goal": [
+        4,
+        3
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113226,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 226,
+      "start": [
+        5,
+        0
+      ],
+      "goal": [
+        4,
+        3
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113227,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 227,
+      "start": [
+        5,
+        0
+      ],
+      "goal": [
+        4,
+        3
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113228,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 228,
+      "start": [
+        5,
+        3
+      ],
+      "goal": [
+        6,
+        4
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113229,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 229,
+      "start": [
+        5,
+        3
+      ],
+      "goal": [
+        6,
+        4
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113230,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 230,
+      "start": [
+        5,
+        3
+      ],
+      "goal": [
+        6,
+        4
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113231,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 231,
+      "start": [
+        6,
+        1
+      ],
+      "goal": [
+        6,
+        3
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113232,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 232,
+      "start": [
+        6,
+        1
+      ],
+      "goal": [
+        6,
+        3
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113233,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 233,
+      "start": [
+        6,
+        1
+      ],
+      "goal": [
+        6,
+        3
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113234,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 234,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        5,
+        1
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113235,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 235,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        5,
+        1
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113236,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 236,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        5,
+        1
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113237,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 237,
+      "start": [
+        6,
+        4
+      ],
+      "goal": [
+        5,
+        7
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113238,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 238,
+      "start": [
+        6,
+        4
+      ],
+      "goal": [
+        5,
+        7
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113239,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 239,
+      "start": [
+        6,
+        4
+      ],
+      "goal": [
+        5,
+        7
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113240,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 240,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        2,
+        7
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113241,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 241,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        2,
+        7
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113242,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 242,
+      "start": [
+        6,
+        7
+      ],
+      "goal": [
+        2,
+        7
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113243,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 10
+    },
+    {
+      "task_id": 243,
+      "start": [
+        1,
+        6
+      ],
+      "goal": [
+        2,
+        4
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113244,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 244,
+      "start": [
+        1,
+        6
+      ],
+      "goal": [
+        2,
+        4
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113245,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 245,
+      "start": [
+        1,
+        6
+      ],
+      "goal": [
+        2,
+        4
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113246,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 246,
+      "start": [
+        4,
+        5
+      ],
+      "goal": [
+        6,
+        6
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113247,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 247,
+      "start": [
+        4,
+        5
+      ],
+      "goal": [
+        6,
+        6
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113248,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 248,
+      "start": [
+        4,
+        5
+      ],
+      "goal": [
+        6,
+        6
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113249,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 249,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        6,
+        3
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113250,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 250,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        6,
+        3
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113251,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 251,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        6,
+        3
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113252,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 252,
+      "start": [
+        6,
+        1
+      ],
+      "goal": [
+        1,
+        1
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113253,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 253,
+      "start": [
+        6,
+        1
+      ],
+      "goal": [
+        1,
+        1
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113254,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 254,
+      "start": [
+        6,
+        1
+      ],
+      "goal": [
+        1,
+        1
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113255,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 255,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        3,
+        6
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113256,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 256,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        3,
+        6
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113257,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 257,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        3,
+        6
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113258,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 258,
+      "start": [
+        7,
+        5
+      ],
+      "goal": [
+        3,
+        2
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113259,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 259,
+      "start": [
+        7,
+        5
+      ],
+      "goal": [
+        3,
+        2
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113260,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 260,
+      "start": [
+        7,
+        5
+      ],
+      "goal": [
+        3,
+        2
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113261,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 261,
+      "start": [
+        7,
+        7
+      ],
+      "goal": [
+        4,
+        5
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113262,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 262,
+      "start": [
+        7,
+        7
+      ],
+      "goal": [
+        4,
+        5
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113263,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 263,
+      "start": [
+        7,
+        7
+      ],
+      "goal": [
+        4,
+        5
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113264,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 11
+    },
+    {
+      "task_id": 264,
+      "start": [
+        0,
+        2
+      ],
+      "goal": [
+        0,
+        6
+      ],
+      "heading": 0.0,
+      "seed": 2026113265,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 265,
+      "start": [
+        0,
+        2
+      ],
+      "goal": [
+        0,
+        6
+      ],
+      "heading": 0.0,
+      "seed": 2026113266,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 266,
+      "start": [
+        0,
+        2
+      ],
+      "goal": [
+        0,
+        6
+      ],
+      "heading": 0.0,
+      "seed": 2026113267,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 267,
+      "start": [
+        0,
+        3
+      ],
+      "goal": [
+        0,
+        5
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113268,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 268,
+      "start": [
+        0,
+        3
+      ],
+      "goal": [
+        0,
+        5
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113269,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 269,
+      "start": [
+        0,
+        3
+      ],
+      "goal": [
+        0,
+        5
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113270,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 270,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113271,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 271,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113272,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 272,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113273,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 273,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        7,
+        4
+      ],
+      "heading": 0.0,
+      "seed": 2026113274,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 274,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        7,
+        4
+      ],
+      "heading": 0.0,
+      "seed": 2026113275,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 275,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        7,
+        4
+      ],
+      "heading": 0.0,
+      "seed": 2026113276,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 276,
+      "start": [
+        5,
+        1
+      ],
+      "goal": [
+        7,
+        3
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113277,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 277,
+      "start": [
+        5,
+        1
+      ],
+      "goal": [
+        7,
+        3
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113278,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 278,
+      "start": [
+        5,
+        1
+      ],
+      "goal": [
+        7,
+        3
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113279,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 279,
+      "start": [
+        5,
+        3
+      ],
+      "goal": [
+        6,
+        2
+      ],
+      "heading": 0.0,
+      "seed": 2026113280,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 280,
+      "start": [
+        5,
+        3
+      ],
+      "goal": [
+        6,
+        2
+      ],
+      "heading": 0.0,
+      "seed": 2026113281,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 281,
+      "start": [
+        5,
+        3
+      ],
+      "goal": [
+        6,
+        2
+      ],
+      "heading": 0.0,
+      "seed": 2026113282,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 282,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        7,
+        1
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113283,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 283,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        7,
+        1
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113284,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 284,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        7,
+        1
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113285,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 285,
+      "start": [
+        6,
+        5
+      ],
+      "goal": [
+        4,
+        3
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113286,
+      "repeat": 0,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 286,
+      "start": [
+        6,
+        5
+      ],
+      "goal": [
+        4,
+        3
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113287,
+      "repeat": 1,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 287,
+      "start": [
+        6,
+        5
+      ],
+      "goal": [
+        4,
+        3
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113288,
+      "repeat": 2,
+      "distance_bin": 2,
+      "graph_distance": 12
+    },
+    {
+      "task_id": 288,
+      "start": [
+        3,
+        3
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113289,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 13
+    },
+    {
+      "task_id": 289,
+      "start": [
+        3,
+        3
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113290,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 13
+    },
+    {
+      "task_id": 290,
+      "start": [
+        3,
+        3
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113291,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 13
+    },
+    {
+      "task_id": 291,
+      "start": [
+        3,
+        5
+      ],
+      "goal": [
+        5,
+        7
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113292,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 14
+    },
+    {
+      "task_id": 292,
+      "start": [
+        3,
+        5
+      ],
+      "goal": [
+        5,
+        7
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113293,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 14
+    },
+    {
+      "task_id": 293,
+      "start": [
+        3,
+        5
+      ],
+      "goal": [
+        5,
+        7
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113294,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 14
+    },
+    {
+      "task_id": 294,
+      "start": [
+        4,
+        5
+      ],
+      "goal": [
+        5,
+        6
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113295,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 14
+    },
+    {
+      "task_id": 295,
+      "start": [
+        4,
+        5
+      ],
+      "goal": [
+        5,
+        6
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113296,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 14
+    },
+    {
+      "task_id": 296,
+      "start": [
+        4,
+        5
+      ],
+      "goal": [
+        5,
+        6
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113297,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 14
+    },
+    {
+      "task_id": 297,
+      "start": [
+        5,
+        1
+      ],
+      "goal": [
+        2,
+        0
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113298,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 14
+    },
+    {
+      "task_id": 298,
+      "start": [
+        5,
+        1
+      ],
+      "goal": [
+        2,
+        0
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113299,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 14
+    },
+    {
+      "task_id": 299,
+      "start": [
+        5,
+        1
+      ],
+      "goal": [
+        2,
+        0
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113300,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 14
+    },
+    {
+      "task_id": 300,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        6,
+        0
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113301,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 14
+    },
+    {
+      "task_id": 301,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        6,
+        0
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113302,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 14
+    },
+    {
+      "task_id": 302,
+      "start": [
+        6,
+        2
+      ],
+      "goal": [
+        6,
+        0
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113303,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 14
+    },
+    {
+      "task_id": 303,
+      "start": [
+        2,
+        0
+      ],
+      "goal": [
+        4,
+        2
+      ],
+      "heading": 0.0,
+      "seed": 2026113304,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 16
+    },
+    {
+      "task_id": 304,
+      "start": [
+        2,
+        0
+      ],
+      "goal": [
+        4,
+        2
+      ],
+      "heading": 0.0,
+      "seed": 2026113305,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 16
+    },
+    {
+      "task_id": 305,
+      "start": [
+        2,
+        0
+      ],
+      "goal": [
+        4,
+        2
+      ],
+      "heading": 0.0,
+      "seed": 2026113306,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 16
+    },
+    {
+      "task_id": 306,
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        5,
+        7
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113307,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 16
+    },
+    {
+      "task_id": 307,
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        5,
+        7
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113308,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 16
+    },
+    {
+      "task_id": 308,
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        5,
+        7
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113309,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 16
+    },
+    {
+      "task_id": 309,
+      "start": [
+        3,
+        2
+      ],
+      "goal": [
+        2,
+        0
+      ],
+      "heading": 0.0,
+      "seed": 2026113310,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 17
+    },
+    {
+      "task_id": 310,
+      "start": [
+        3,
+        2
+      ],
+      "goal": [
+        2,
+        0
+      ],
+      "heading": 0.0,
+      "seed": 2026113311,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 17
+    },
+    {
+      "task_id": 311,
+      "start": [
+        3,
+        2
+      ],
+      "goal": [
+        2,
+        0
+      ],
+      "heading": 0.0,
+      "seed": 2026113312,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 17
+    },
+    {
+      "task_id": 312,
+      "start": [
+        4,
+        7
+      ],
+      "goal": [
+        1,
+        5
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113313,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 17
+    },
+    {
+      "task_id": 313,
+      "start": [
+        4,
+        7
+      ],
+      "goal": [
+        1,
+        5
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113314,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 17
+    },
+    {
+      "task_id": 314,
+      "start": [
+        4,
+        7
+      ],
+      "goal": [
+        1,
+        5
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113315,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 17
+    },
+    {
+      "task_id": 315,
+      "start": [
+        5,
+        7
+      ],
+      "goal": [
+        0,
+        4
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113316,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 18
+    },
+    {
+      "task_id": 316,
+      "start": [
+        5,
+        7
+      ],
+      "goal": [
+        0,
+        4
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113317,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 18
+    },
+    {
+      "task_id": 317,
+      "start": [
+        5,
+        7
+      ],
+      "goal": [
+        0,
+        4
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113318,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 18
+    },
+    {
+      "task_id": 318,
+      "start": [
+        3,
+        1
+      ],
+      "goal": [
+        7,
+        2
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113319,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 19
+    },
+    {
+      "task_id": 319,
+      "start": [
+        3,
+        1
+      ],
+      "goal": [
+        7,
+        2
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113320,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 19
+    },
+    {
+      "task_id": 320,
+      "start": [
+        3,
+        1
+      ],
+      "goal": [
+        7,
+        2
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113321,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 19
+    },
+    {
+      "task_id": 321,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        4,
+        3
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113322,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 20
+    },
+    {
+      "task_id": 322,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        4,
+        3
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113323,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 20
+    },
+    {
+      "task_id": 323,
+      "start": [
+        0,
+        7
+      ],
+      "goal": [
+        4,
+        3
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113324,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 20
+    },
+    {
+      "task_id": 324,
+      "start": [
+        4,
+        4
+      ],
+      "goal": [
+        0,
+        6
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113325,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 20
+    },
+    {
+      "task_id": 325,
+      "start": [
+        4,
+        4
+      ],
+      "goal": [
+        0,
+        6
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113326,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 20
+    },
+    {
+      "task_id": 326,
+      "start": [
+        4,
+        4
+      ],
+      "goal": [
+        0,
+        6
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113327,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 20
+    },
+    {
+      "task_id": 327,
+      "start": [
+        0,
+        4
+      ],
+      "goal": [
+        6,
+        3
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113328,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 21
+    },
+    {
+      "task_id": 328,
+      "start": [
+        0,
+        4
+      ],
+      "goal": [
+        6,
+        3
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113329,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 21
+    },
+    {
+      "task_id": 329,
+      "start": [
+        0,
+        4
+      ],
+      "goal": [
+        6,
+        3
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113330,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 21
+    },
+    {
+      "task_id": 330,
+      "start": [
+        4,
+        3
+      ],
+      "goal": [
+        0,
+        6
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113331,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 21
+    },
+    {
+      "task_id": 331,
+      "start": [
+        4,
+        3
+      ],
+      "goal": [
+        0,
+        6
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113332,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 21
+    },
+    {
+      "task_id": 332,
+      "start": [
+        4,
+        3
+      ],
+      "goal": [
+        0,
+        6
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113333,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 21
+    },
+    {
+      "task_id": 333,
+      "start": [
+        4,
+        5
+      ],
+      "goal": [
+        2,
+        0
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113334,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 21
+    },
+    {
+      "task_id": 334,
+      "start": [
+        4,
+        5
+      ],
+      "goal": [
+        2,
+        0
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113335,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 21
+    },
+    {
+      "task_id": 335,
+      "start": [
+        4,
+        5
+      ],
+      "goal": [
+        2,
+        0
+      ],
+      "heading": 2.356194490192345,
+      "seed": 2026113336,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 21
+    },
+    {
+      "task_id": 336,
+      "start": [
+        6,
+        4
+      ],
+      "goal": [
+        1,
+        0
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113337,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 21
+    },
+    {
+      "task_id": 337,
+      "start": [
+        6,
+        4
+      ],
+      "goal": [
+        1,
+        0
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113338,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 21
+    },
+    {
+      "task_id": 338,
+      "start": [
+        6,
+        4
+      ],
+      "goal": [
+        1,
+        0
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113339,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 21
+    },
+    {
+      "task_id": 339,
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "heading": 0.0,
+      "seed": 2026113340,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 23
+    },
+    {
+      "task_id": 340,
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "heading": 0.0,
+      "seed": 2026113341,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 23
+    },
+    {
+      "task_id": 341,
+      "start": [
+        1,
+        3
+      ],
+      "goal": [
+        5,
+        4
+      ],
+      "heading": 0.0,
+      "seed": 2026113342,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 23
+    },
+    {
+      "task_id": 342,
+      "start": [
+        1,
+        7
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113343,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 23
+    },
+    {
+      "task_id": 343,
+      "start": [
+        1,
+        7
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113344,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 23
+    },
+    {
+      "task_id": 344,
+      "start": [
+        1,
+        7
+      ],
+      "goal": [
+        4,
+        1
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113345,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 23
+    },
+    {
+      "task_id": 345,
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        0,
+        5
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113346,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 25
+    },
+    {
+      "task_id": 346,
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        0,
+        5
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113347,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 25
+    },
+    {
+      "task_id": 347,
+      "start": [
+        4,
+        2
+      ],
+      "goal": [
+        0,
+        5
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113348,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 25
+    },
+    {
+      "task_id": 348,
+      "start": [
+        0,
+        5
+      ],
+      "goal": [
+        5,
+        1
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113349,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 27
+    },
+    {
+      "task_id": 349,
+      "start": [
+        0,
+        5
+      ],
+      "goal": [
+        5,
+        1
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113350,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 27
+    },
+    {
+      "task_id": 350,
+      "start": [
+        0,
+        5
+      ],
+      "goal": [
+        5,
+        1
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113351,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 27
+    },
+    {
+      "task_id": 351,
+      "start": [
+        3,
+        2
+      ],
+      "goal": [
+        0,
+        4
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113352,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 27
+    },
+    {
+      "task_id": 352,
+      "start": [
+        3,
+        2
+      ],
+      "goal": [
+        0,
+        4
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113353,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 27
+    },
+    {
+      "task_id": 353,
+      "start": [
+        3,
+        2
+      ],
+      "goal": [
+        0,
+        4
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113354,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 27
+    },
+    {
+      "task_id": 354,
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113355,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 27
+    },
+    {
+      "task_id": 355,
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113356,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 27
+    },
+    {
+      "task_id": 356,
+      "start": [
+        5,
+        5
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "heading": 0.7853981633974483,
+      "seed": 2026113357,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 27
+    },
+    {
+      "task_id": 357,
+      "start": [
+        3,
+        6
+      ],
+      "goal": [
+        3,
+        0
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113358,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 28
+    },
+    {
+      "task_id": 358,
+      "start": [
+        3,
+        6
+      ],
+      "goal": [
+        3,
+        0
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113359,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 28
+    },
+    {
+      "task_id": 359,
+      "start": [
+        3,
+        6
+      ],
+      "goal": [
+        3,
+        0
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113360,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 28
+    },
+    {
+      "task_id": 360,
+      "start": [
+        7,
+        0
+      ],
+      "goal": [
+        2,
+        4
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113361,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 31
+    },
+    {
+      "task_id": 361,
+      "start": [
+        7,
+        0
+      ],
+      "goal": [
+        2,
+        4
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113362,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 31
+    },
+    {
+      "task_id": 362,
+      "start": [
+        7,
+        0
+      ],
+      "goal": [
+        2,
+        4
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113363,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 31
+    },
+    {
+      "task_id": 363,
+      "start": [
+        4,
+        1
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113364,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 32
+    },
+    {
+      "task_id": 364,
+      "start": [
+        4,
+        1
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113365,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 32
+    },
+    {
+      "task_id": 365,
+      "start": [
+        4,
+        1
+      ],
+      "goal": [
+        0,
+        1
+      ],
+      "heading": 1.5707963267948966,
+      "seed": 2026113366,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 32
+    },
+    {
+      "task_id": 366,
+      "start": [
+        6,
+        0
+      ],
+      "goal": [
+        1,
+        5
+      ],
+      "heading": 0.0,
+      "seed": 2026113367,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 32
+    },
+    {
+      "task_id": 367,
+      "start": [
+        6,
+        0
+      ],
+      "goal": [
+        1,
+        5
+      ],
+      "heading": 0.0,
+      "seed": 2026113368,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 32
+    },
+    {
+      "task_id": 368,
+      "start": [
+        6,
+        0
+      ],
+      "goal": [
+        1,
+        5
+      ],
+      "heading": 0.0,
+      "seed": 2026113369,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 32
+    },
+    {
+      "task_id": 369,
+      "start": [
+        1,
+        6
+      ],
+      "goal": [
+        6,
+        0
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113370,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 33
+    },
+    {
+      "task_id": 370,
+      "start": [
+        1,
+        6
+      ],
+      "goal": [
+        6,
+        0
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113371,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 33
+    },
+    {
+      "task_id": 371,
+      "start": [
+        1,
+        6
+      ],
+      "goal": [
+        6,
+        0
+      ],
+      "heading": 5.497787143782138,
+      "seed": 2026113372,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 33
+    },
+    {
+      "task_id": 372,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        1,
+        0
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113373,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 33
+    },
+    {
+      "task_id": 373,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        1,
+        0
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113374,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 33
+    },
+    {
+      "task_id": 374,
+      "start": [
+        4,
+        6
+      ],
+      "goal": [
+        1,
+        0
+      ],
+      "heading": 4.71238898038469,
+      "seed": 2026113375,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 33
+    },
+    {
+      "task_id": 375,
+      "start": [
+        0,
+        5
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113376,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 36
+    },
+    {
+      "task_id": 376,
+      "start": [
+        0,
+        5
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113377,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 36
+    },
+    {
+      "task_id": 377,
+      "start": [
+        0,
+        5
+      ],
+      "goal": [
+        2,
+        1
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113378,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 36
+    },
+    {
+      "task_id": 378,
+      "start": [
+        1,
+        2
+      ],
+      "goal": [
+        3,
+        4
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113379,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 38
+    },
+    {
+      "task_id": 379,
+      "start": [
+        1,
+        2
+      ],
+      "goal": [
+        3,
+        4
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113380,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 38
+    },
+    {
+      "task_id": 380,
+      "start": [
+        1,
+        2
+      ],
+      "goal": [
+        3,
+        4
+      ],
+      "heading": 3.141592653589793,
+      "seed": 2026113381,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 38
+    },
+    {
+      "task_id": 381,
+      "start": [
+        1,
+        2
+      ],
+      "goal": [
+        0,
+        0
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113382,
+      "repeat": 0,
+      "distance_bin": 3,
+      "graph_distance": 45
+    },
+    {
+      "task_id": 382,
+      "start": [
+        1,
+        2
+      ],
+      "goal": [
+        0,
+        0
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113383,
+      "repeat": 1,
+      "distance_bin": 3,
+      "graph_distance": 45
+    },
+    {
+      "task_id": 383,
+      "start": [
+        1,
+        2
+      ],
+      "goal": [
+        0,
+        0
+      ],
+      "heading": 3.9269908169872414,
+      "seed": 2026113384,
+      "repeat": 2,
+      "distance_bin": 3,
+      "graph_distance": 45
+    }
+  ]
+}
